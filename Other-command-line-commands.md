@@ -1,21 +1,23 @@
 ##### Archiving with tar
-Compress everything in the current directory
+Compress everything in the current directory  
 `tar cvzf [filename.tgz] .`
 
-List files
+List files  
 `tar --list -f mytarfile.tgz`
 
-Uncompress
+Uncompress  
 `tar zxvf server-farm-credentials.tgz`
 
-##### Archiving with zip
+***
+
+##### Archiving with zip  
 Create zip file from current dir
 `zip -r settings.zip .`
 
-List zipped files
+List zipped files  
 `unzip -l settings.zip`
 
-Unzip file
+Unzip file  
 `unzip settings.zip`
 
 
