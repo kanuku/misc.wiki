@@ -17,8 +17,9 @@ tar cvzf [filename.tgz] .
 tar --list -f mytarfile.tgz
 ```
 
-Uncompress
+
 ```sh
+# Uncompress archive
 tar zxvf server-farm-credentials.tgz
 ```
 
