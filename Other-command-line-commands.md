@@ -12,7 +12,8 @@ tar cvzf [filename.tgz] .
 
 List files
 ```sh
-tar --list -f mytarfile.tgz```
+tar --list -f mytarfile.tgz
+```
 
 Uncompress
 ```sh
