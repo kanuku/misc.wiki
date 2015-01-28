@@ -1,23 +1,34 @@
-##### Archiving with tar
-Compress everything in the current directory  
-`tar cvzf [filename.tgz] .`
+#### Uploading files to host
+```sh
+scp -r test.tgz ubuntu@10.144.106.240:/tmp/
 
-List files  
-`tar --list -f mytarfile.tgz`
+#### Archiving with tar
+Compress everything in the current directory
+```sh
+tar cvzf [filename.tgz] .`
 
-Uncompress  
-`tar zxvf server-farm-credentials.tgz`
+List files
+```sh
+tar --list -f mytarfile.tgz`
+
+Uncompress
+```sh
+tar zxvf server-farm-credentials.tgz
+```
 
 ***
 
-##### Archiving with zip  
+#### Archiving with zip
 Create zip file from current dir
-`zip -r settings.zip .`
+```sh
+zip -r settings.zip .
+```
+List zipped files
+```sh
+unzip -l settings.zip
+```
 
-List zipped files  
-`unzip -l settings.zip`
-
-Unzip file  
-`unzip settings.zip`
-
-
+Unzip file
+```sh
+unzip settings.zip
+```
