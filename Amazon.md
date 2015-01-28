@@ -1,0 +1,1 @@
+[Page for mounting devices](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-using-volumes.html)
