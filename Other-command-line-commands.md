@@ -1,7 +1,9 @@
 #### Uploading files to host
 ```sh
 scp -r test.tgz ubuntu@10.144.106.240:/tmp/
+```
 
+***
 #### Archiving with tar
 Compress everything in the current directory
 ```sh
