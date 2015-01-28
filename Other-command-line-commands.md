@@ -7,11 +7,12 @@ scp -r test.tgz ubuntu@10.144.106.240:/tmp/
 #### Archiving with tar
 Compress everything in the current directory
 ```sh
-tar cvzf [filename.tgz] .`
+tar cvzf [filename.tgz] .
+```
 
 List files
 ```sh
-tar --list -f mytarfile.tgz`
+tar --list -f mytarfile.tgz```
 
 Uncompress
 ```sh
