@@ -1,6 +1,7 @@
 #### See how much space your docker container is using
+```sh
 sudo du -d 2 -h /var/lib/docker/devicemapper | grep `docker inspect -f "{{.Id}}" fashion-advice-master`
-
+```
 ***
 
 Mounts `/tmp/jenkins` folder from the host machine to `/var/jenkins_home` on the host machine.  
