@@ -8,7 +8,11 @@ Mounts `/tmp/jenkins` folder from the host machine to `/var/jenkins_home` on the
 ```sh
 docker run -it  -v /tmp/jenkins:/var/jenkins_home busybox
 ```
-
+***
+```sh
+rm .boot2docker/boot2docker.iso
+```
+***
 
 
 Docker
