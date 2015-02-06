@@ -1,13 +1,13 @@
 ##### This is a new file called temp.cpp  
 **C+x C+f** : Opens a file, asks for the file name. if it cannot find the file, create the file.  
-_C+x C+s_ : Saves the file without a prompt  
-C-x s   : Save all files with a prompt  
+**C+x C+s** : Saves the file without a prompt  
+**C+x s**   : Save all files with a prompt  
 
 Everytime you save a file, Emacs creates another file with the neam "filename~".  
 This tilde(~) file is the previous version of the file. It will be in the same dir.  
 Also, Emacs auto-saves everything you type to a file with the name "#filename#".  
 If you quit Emacs without saving, you can see this auto-save file. Let's do that.  
-C-x C-c : Quits Emacs  
+**C+x C+c** : Quits Emacs  
  
 M-x recover-file : recovers the auto-saved file. ( M = Escape key)  
  
