@@ -10,6 +10,7 @@ docker run -it  -v /tmp/jenkins:/var/jenkins_home busybox
 ```
 ***
 ```sh
+# Removes the current image
 rm .boot2docker/boot2docker.iso
 ```
 ***
