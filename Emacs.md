@@ -1,6 +1,6 @@
 ##### This is a new file called temp.cpp  
-*C-x C-f* : Opens a file, asks for the file name. if it cannot find the file, create the file.  
-C-x C-s : Saves the file without a prompt  
+_C+x C+f_ : Opens a file, asks for the file name. if it cannot find the file, create the file.  
+_C+x C+s_ : Saves the file without a prompt  
 C-x s   : Save all files with a prompt  
 
 Everytime you save a file, Emacs creates another file with the neam "filename~".  
