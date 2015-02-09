@@ -9,6 +9,11 @@ cat /etc/group
 
 # How to add a group with a GID group ?
 groupadd -g 999 docker
+
+#Next, add a user called jan to group developers:
+useradd -G developers jan
+
+
 ```
 
 
