@@ -8,8 +8,9 @@ getent group docker
 cat /etc/group
 
 # How to add a group with a GID group ?
-
 groupadd -g 999 docker
 ```
+
+
 
 
