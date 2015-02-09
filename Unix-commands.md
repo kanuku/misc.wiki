@@ -1,10 +1,12 @@
-##### How to find out group GID?
-
+##### Groups
 ```sh
-# For user group
+# Getting the GUID for the docker group
 getent group docker
-
 # Or
 cat /etc/group
+# How to add a group with a GID group ?
 
+groupadd -g 999 docker
 ```
+
+
