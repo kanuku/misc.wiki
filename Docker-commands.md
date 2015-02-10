@@ -72,4 +72,6 @@ docker logs <containername>
 
 ***
 # Getting the Image name from a created docker image
+```sh
 docker inspect --format "{{ .Config.Image }}" container name
+```
