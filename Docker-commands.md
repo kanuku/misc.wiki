@@ -67,3 +67,9 @@ docker exec -it <container_name> bash
 # To see the loggings
 
 docker logs <containername>
+
+
+
+***
+# Getting the Image name from a created docker image
+docker inspect --format "{{ .Config.Image }}" container name
