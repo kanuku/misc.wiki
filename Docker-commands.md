@@ -10,7 +10,7 @@ docker run -it  -v /tmp/jenkins:/var/jenkins_home busybox
 ```
 ***
 ```sh
-# Removes the current image
+#### Removes the current image
 rm .boot2docker/boot2docker.iso
 ```
 ***
@@ -60,18 +60,18 @@ https://stash.zalando.net/projects/CD
 
 
 
-# To log into the container
+#### To log into the container
 docker exec -it <container_name> bash
 
 
-# To see the loggings
+#### To see the loggings
 
 docker logs <containername>
 
 
 
 ***
-# Getting the Image name from a created docker image
+#### Extracting information from docker cli
 ```sh
 docker inspect --format "{{ .Config.Image }}" container name
 ```
