@@ -22,3 +22,8 @@ usermod -aG developers jan
 
 
 
+##### Users
+```sh
+# Delete user with home directory
+userdel -r username
+```
