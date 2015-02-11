@@ -1,4 +1,5 @@
-http://www.ekynoxe.com/git-post-receive-for-multiple-remote-branches-and-work-trees/
-http://krisjordan.com/essays/setting-up-push-to-deploy-with-git
-http://www.hagenburger.net/BLOG/How-to-auto-deploy-Rails-apps-after-Git-push.html
-https://www.digitalocean.com/community/tutorials/how-to-set-up-automatic-deployment-with-git-with-a-vps
+[example-1](http://www.ekynoxe.com/git-post-receive-for-multiple-remote-branches-and-work-trees/)
+[example-2](http://krisjordan.com/essays/setting-up-push-to-deploy-with-git)
+[example-3](http://www.hagenburger.net/BLOG/How-to-auto-deploy-Rails-apps-after-Git-push.html)
+[example-4](https://www.digitalocean.com/community/tutorials/how-to-set-up-automatic-deployment-with-git-with-a-vps)
+[example-5](http://stackoverflow.com/questions/9905882/git-post-receive-not-working-correctly)
