@@ -1,3 +1,4 @@
+1. [Simple](http://toroid.org/ams/git-website-howto)
 1. [example](http://www.ekynoxe.com/git-post-receive-for-multiple-remote-branches-and-work-trees/)  
 1. [example](http://krisjordan.com/essays/setting-up-push-to-deploy-with-git)  
 1. [example](http://www.hagenburger.net/BLOG/How-to-auto-deploy-Rails-apps-after-Git-push.html)  
