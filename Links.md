@@ -15,3 +15,6 @@
 
 #### programming in bash
 [Tutorial with extended examples](http://linuxconfig.org/bash-scripting-tutorial)
+
+#### AWS
+[Page for mounting devices](http://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-using-volumes.html)  
