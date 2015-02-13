@@ -1,0 +1,1 @@
+cp go-mode.el.repo/*.el .
