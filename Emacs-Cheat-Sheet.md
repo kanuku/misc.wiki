@@ -103,7 +103,7 @@ M-x pwd   : Prints the working directory
 
 ```
 ***
-##### Go with Emacs (writing go)
+##### Go support in Emacs
 ```sh
 # To install go-mode manually, create and navigate to ~/.dofiles/emacs.  
 mkdir ~/.dofiles/emacs && cd ~/.dofiles/emacs
@@ -120,6 +120,21 @@ Open emacs configuration file `~/.emacs.d/init.el` and add:
 (require 'go-mode-autoloads)
 ```
 [How to install go support](http://tleyden.github.io/blog/2014/05/22/configure-emacs-as-a-go-editor-from-scratch/)  
+***
+##### Auto completion plugin
+```sh
+#Install the go library manually
+go get github.com/nsf/gocode
+# or update
+go get -u github.com/nsf/gocode
+
+# Clone source 
+git clone git@github.com:auto-complete/auto-complete.git /tmp/auto-complete
+
+
+
+```
+
 ***
 [Go Fast and easy](https://github.com/dominikh/go-mode.el)  
 [Installing autocomplete](https://github.com/nsf/gocode)
