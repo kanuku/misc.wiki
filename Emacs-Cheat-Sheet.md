@@ -131,8 +131,15 @@ go get -u github.com/nsf/gocode
 # Clone source 
 git clone git@github.com:auto-complete/auto-complete.git /tmp/auto-complete
 
+# Open emacs and execute [M-x load-file] and load this file:
+/tmp/auto-complete-1.2/etc/install.el
+```
 
-
+Add this line to the end of `~/.emacs.d/init.el`
+```sh
+(add-to-list 'load-path "~/.dotfiles/emacs")
+(require 'auto-complete-config)
+(ac-config-default)
 ```
 
 ***
