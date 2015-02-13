@@ -7,7 +7,7 @@ M - Esc
 ##### Managing files
 ```sh
 Ctrl+x | Ctrl+f : Opens a file, if it cannot find the file, 
-         create the file.  
+                  create the file.  
 Ctrl+x | Ctrl+s : Saves the file without a prompt  
 Ctrl+x | s      : Save all files with a prompt  
 ```
