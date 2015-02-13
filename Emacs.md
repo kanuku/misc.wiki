@@ -9,11 +9,7 @@ Ctrl+x | Ctrl+f : Opens a file, asks for the file name. if it cannot find the fi
 Ctrl+x | Ctrl+s : Saves the file without a prompt  
 Ctrl+x | s: Save all files with a prompt  
 ```
-Everytime you save a file, Emacs creates another file with the name "filename~". 
-This tilde(~) file is the previous version of the file.  
-It will be in the same dir. Also, Emacs auto-saves everything you  
-type to a file with the name "#filename#". If you quit Emacs without  
-saving, you can see this auto-save file. Let's do that.  
+Everytime you save a file, Emacs creates another file with the name "filename~". This tilde(~) file is the previous version of the file. It will be in the same dir. Also, Emacs auto-saves everything you type to a file with the name "#filename#". If you quit Emacs without saving, you can see this auto-save file. Let's do that.  
 
 ##### Miscs
 
@@ -30,7 +26,10 @@ C+space : starts marking/highlighting a region.
 M+w     : Copies this region into the clipboard.  
 C+w     : Cuts this region into the clipboard (deletes the region and copies it to clipboard)  
  
-Saving a region involves hitting C-space to start selecting, and then hitting M-w or C-w to copy or cut it into the clipboard, and then hitting C-y to paste it. If you dont like the region you are selecting, hit C-g.  
+Saving a region involves hitting C-space to start selecting, and then  
+hitting M-w or C-w to copy or cut it into the clipboard, and then  
+hitting C-y to paste it. If you dont like the region you are selecting,  
+hit C-g.  
 C+g     : Always quits your command.  
 ```
   
