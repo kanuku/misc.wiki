@@ -1,6 +1,7 @@
 ##### Keys
-Ctrl - Control
+Ctrl - Control  
 M - Esc
+
 ##### Managing files
 ```sh
 Ctrl+x | Ctrl+f : Opens a file, asks for the file name. if it cannot find the file, create the file.  
