@@ -42,7 +42,7 @@ C+e     : End of line
 M+>     : End of buffer  
 M+<     : Beginning of buffer.  
  
-C+/     : Undo  
+C+/     : Undo, revert changes
 C+g C+/ : Redo  
 ```
 
