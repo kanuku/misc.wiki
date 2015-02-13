@@ -28,8 +28,7 @@ C+w     : Cuts this region into the clipboard (deletes the region and copies it 
  
 #Saving a region involves hitting C-space to start selecting, and then  
 #hitting M-w or C-w to copy or cut it into the clipboard, and then  
-#hitting C-y to paste it. If you dont like the region you are selecting,  
-hit C-g.  
+#hitting C-y to paste it. If you dont like the region you are selecting, hit C-g.  
 C+g     : Always quits your command.  
 ```
   
