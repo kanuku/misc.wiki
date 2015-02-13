@@ -3,6 +3,7 @@
 Ctrl - Control  
 M - Esc
 ```
+***
 ##### Managing files
 ```sh
 Ctrl+x | Ctrl+f : Opens a file, if it cannot find the file, 
@@ -11,14 +12,14 @@ Ctrl+x | Ctrl+s : Saves the file without a prompt
 Ctrl+x | s: Save all files with a prompt  
 ```
 Everytime you save a file, Emacs creates another file with the name "filename~". This tilde(~) file is the previous version of the file. It will be in the same dir. Also, Emacs auto-saves everything you type to a file with the name "#filename#". If you quit Emacs without saving, you can see this auto-save file. Let's do that.  
-
+***
 ##### Miscs
 
 ```sh
 C+x | C+c : Quits Emacs  
 M-x | recover-file : recovers the auto-saved file. ( M = Escape key)  
 ```
-
+***
 ##### Copy/Cut/Paste Commands:  
 ```sh 
 C+k     : Kill/deletes the whole line, puts it into the clipboard.  
@@ -34,7 +35,7 @@ C+w     : Cuts this region into the clipboard (deletes the region
 # hit C-g.  
 C+g     : Always quits your command.  
 ```
-  
+***
 ##### Cursor Commands: 
 ```sh  
 C+a     : Beginning of the line  
@@ -45,8 +46,7 @@ M+<     : Beginning of buffer.
 C+/     : Undo, revert changes
 C+g C+/ : Redo  
 ```
-
-  
+***
 ##### Buffer Management Commands:  
 ```sh  
 C-x b   : Switches buffers, asks you which buffer to switch to  
@@ -61,9 +61,8 @@ C-x 2   : Will make a horizontal cut and show a secondary window
 C-x 3   : Will make a vertical cut and show a secundary window  
 ```
 ***
-   
 ##### Search commands:  
-----------------  
+```sh 
 C-s     : searches forward as you type. Beware \n is not newline, it is C-j.  
           When you are within a search, C-s will find tje nex occurance.   
  
@@ -83,7 +82,7 @@ M-x grep: greps a pattern in the files you specify and shows the result in a *Gr
             buffer. It is similra to 'occur' as you can click/enter on the lines to go  
           to that file.  
 M-x rgrep: will recursively grep in a directory (all the files and subdirectories)  
-  
+```
 ***
   
 ##### Commands:
