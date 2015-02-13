@@ -76,9 +76,9 @@ M-%     : searches and replaces.
 M-s o   : searches and show all the occurrence in an *Occur* buffer. 
           You can click on the lines to jump to those lines.  
  
-M-x grep: greps a pattern in the files you specify and shows the result in a *Grep*  
-            buffer. It is similar to 'occur' as you can click/enter on the lines to go  
-          to that file.  
+M-x grep: greps a pattern in the files you specify and shows the result in 
+          a *Grep* buffer. It is similar to 'occur' as you can click/enter 
+          on the lines to go to that file.  
 M-x rgrep: will recursively grep in a directory (all the files and subdirectories)  
 ```
 ***
