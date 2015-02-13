@@ -35,17 +35,17 @@ C+w     : Cuts this region into the clipboard (deletes the region
 C+g     : Always quits your command.  
 ```
   
-##### Cursor Commands:  
-----------------  
-**C+a**     : Beginning of the line  
-**C+e**     : End of line  
-**M+>**     : End of buffer  
-**M+<**     : Beginning of buffer.  
+##### Cursor Commands: 
+```sh  
+C+a     : Beginning of the line  
+C+e     : End of line  
+M+>     : End of buffer  
+M+<     : Beginning of buffer.  
  
-**C+/**     : Undo  
-**C+g C+/** : Redo  
-  
-***
+C+/     : Undo  
+C+g C+/ : Redo  
+```
+
   
 ##### Buffer Management Commands:  
 ---------------------------  
