@@ -48,17 +48,18 @@ C+g C+/ : Redo
 
   
 ##### Buffer Management Commands:  
----------------------------  
+```sh  
 C-x b   : Switches buffers, asks you which buffer to switch to  
 C-x C-b : Switches buffers, but show you list of buffers in a new window  
-  
-Hit C-x o (other window) to go to other window and hit <enter> on the buffer you want to  
-switch to.  
+
+# Hit C-x o (other window) to go to other window and hit <enter> on the 
+# buffer you want to switch to.  
+
 C-x 0   : Will close that window  
 C-x 1   : Will leave olny one window  
 C-x 2   : Will make a horizontal cut and show a secondary window  
 C-x 3   : Will make a vertical cut and show a secundary window  
-  
+```
 ***
    
 ##### Search commands:  
