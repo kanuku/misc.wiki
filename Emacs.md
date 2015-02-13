@@ -105,5 +105,5 @@ M-x pwd   : Prints the working directory
 
 ##### Writing code with Emacs
 
-[How to install go support](http://tleyden.github.io/blog/2014/05/22/configure-emacs-as-a-go-editor-from-scratch/)
+[How to install go support](http://tleyden.github.io/blog/2014/05/22/configure-emacs-as-a-go-editor-from-scratch/)  
 [Fast and easy](https://github.com/dominikh/go-mode.el)
