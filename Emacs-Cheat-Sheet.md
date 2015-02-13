@@ -108,11 +108,18 @@ M-x pwd   : Prints the working directory
 [How to install go support](http://tleyden.github.io/blog/2014/05/22/configure-emacs-as-a-go-editor-from-scratch/)  
 
 ```sh
-git clone git@github.com:dominikh/go-mode.el.git
+# To install go-mode manually, create and navigate to ~/.dofiles/emacs.  
+mkdir ~/.dofiles/emacs && cd ~/.dofiles/emacs
+
+# Clone dir
+git clone git@github.com:dominikh/go-mode.el.git go-mode.el.repo/
+
+# Copy go-mode.el and go-mode-autoloads.el into ~/.dofiles/emacs
+cp go-mode.el.repo/*.el .
 ````
-To install go-mode manually, place go-mode.el and go-mode-autoloads.el in a directory of your choice, add it to your load path and require 'go-mode-autoloads:  
+Open emacs configuration file `~/.emacs.d/init.el` and add:  
 ```sh
-(add-to-list 'load-path "/place/where/you/put/it/")
+(add-to-list 'load-path "~/.dofiles/emacs")
 (require 'go-mode-autoloads)
 ```
 
