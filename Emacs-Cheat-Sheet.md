@@ -109,10 +109,10 @@ M-x pwd   : Prints the working directory
 mkdir ~/.dofiles/emacs && cd ~/.dofiles/emacs
 
 # Clone dir
-git clone git@github.com:dominikh/go-mode.el.git go-mode.el.repo/
+git clone git@github.com:dominikh/go-mode.el.git /tmp/go-mode.el.repo/
 
 # Copy go-mode.el and go-mode-autoloads.el into ~/.dofiles/emacs
-cp go-mode.el.repo/*.el .
+cp /tmp/go-mode.el.repo/*.el  ~/.dofiles/emacs
 ````
 Open emacs configuration file `~/.emacs.d/init.el` and add:  
 ```sh
@@ -142,8 +142,12 @@ Add this line to the end of `~/.emacs.d/init.el`
 ```sh
 # Install the go library manually
 go get github.com/nsf/gocode
+
 # or update
 go get -u github.com/nsf/gocode
+
+# Clone gocode
+git clone git@github.com:nsf/gocode.git /tmp/gocode
 ```
 ***
 ##### 
