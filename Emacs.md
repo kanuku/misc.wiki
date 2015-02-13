@@ -85,18 +85,17 @@ M-x rgrep: will recursively grep in a directory (all the files and subdirectorie
 ```
 ***
   
-##### Commands:
----------
-Emacs understands elisp. It is a dialect of lisp.
+##### Lisp:
+```sh
+# Emacs understands elisp. It is a dialect of lisp.
 M-x command-name : Will execute the command.
 M-x pwd   : Prints the working directory
 
   int a = 3;
       int b= 5; 
-
-
+```
+***
 ##### Emacs configuration files
-
 ```sh
 # This is the location on a mac
 ~/.emacs.d/init.el
