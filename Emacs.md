@@ -11,12 +11,13 @@ Ctrl+x | s: Save all files with a prompt
 ```
 Everytime you save a file, Emacs creates another file with the neam "filename~". 
 This tilde(~) file is the previous version of the file. It will be in the same dir. Also, Emacs auto-saves everything you type to a file with the name "#filename#". If you quit Emacs without saving, you can see this auto-save file. Let's do that.  
+
+##### Miscs
+
 ```sh
 C+x | C+c : Quits Emacs  
+M-x | recover-file : recovers the auto-saved file. ( M = Escape key)  
 ```
-
-**M-x recover-file** : recovers the auto-saved file. ( M = Escape key)  
- 
 ***  
   
 ##### Copy/Cut/Paste Commands:  
