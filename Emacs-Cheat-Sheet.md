@@ -139,8 +139,8 @@ Add this line to the end of `~/.emacs.d/init.el`
 ```
 ***
 ##### Install gocode auto completion plugin
-Install the go library manually
 ```sh
+# Install the go library manually
 go get github.com/nsf/gocode
 # or update
 go get -u github.com/nsf/gocode
