@@ -40,8 +40,8 @@ C+g     : Always quits your command.
 ```sh  
 C+a     : Beginning of the line  
 C+e     : End of line  
-M+>     : End of buffer  
-M+<     : Beginning of buffer.  
+M+>     : End of line/buffer  
+M+<     : Beginning of line/buffer.  
  
 C+/     : Undo, revert changes
 C+g C+/ : Redo  
