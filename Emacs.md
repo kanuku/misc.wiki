@@ -1,4 +1,7 @@
-##### This is a new file called temp.cpp  
+##### Keys
+Ctrl - Control
+M - Esc
+##### Managing files
 ```sh
 Ctrl+x | Ctrl+f : Opens a file, asks for the file name. if it cannot find the file, create the file.  
 Ctrl+x | Ctrl+s : Saves the file without a prompt  
