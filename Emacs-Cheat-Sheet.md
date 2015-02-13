@@ -16,7 +16,7 @@ Everytime you save a file, Emacs creates another file with the name "filename~".
 ##### Miscs
 
 ```sh
-C+x | C+c : Quits Emacs  
+C+x | C+c          : Quits Emacs  
 M-x | recover-file : recovers the auto-saved file. ( M = Escape key)  
 ```
 ***
@@ -150,8 +150,12 @@ go get -u github.com/nsf/gocode
 git clone git@github.com:nsf/gocode.git /tmp/gocode
 
 # Copy the emacs lisp files to your to a directory which is in your 'load-path' in emacs. 
-cp /tmp/gocod/emacs/go-autocomplete.el ~/.dotfiles/emacs
-
+cp /tmp/gocode/emacs/go-autocomplete.el ~/.dotfiles/emacs
+```
+Add this line to the end of `~/.emacs.d/init.el`
+```sh
+(require 'go-autocomplete)
+(require 'auto-complete-config)
 ```
 ***
 ##### 
