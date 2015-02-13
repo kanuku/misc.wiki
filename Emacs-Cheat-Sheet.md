@@ -111,10 +111,10 @@ mkdir ~/.dofiles/emacs && cd ~/.dofiles/emacs
 # Clone dir
 git clone git@github.com:dominikh/go-mode.el.git /tmp/go-mode.el.repo/
 
-# Copy go-mode.el and go-mode-autoloads.el into ~/.dofiles/emacs
+# Copy the Emac Lisp files into ~/.dofiles/emacs
 cp /tmp/go-mode.el.repo/*.el  ~/.dofiles/emacs
 ````
-Open emacs configuration file `~/.emacs.d/init.el` and add:  
+Now add the directory to the load path of Emacs, open emacs:  
 ```sh
 (add-to-list 'load-path "~/.dofiles/emacs")
 (require 'go-mode-autoloads)
@@ -148,6 +148,10 @@ go get -u github.com/nsf/gocode
 
 # Clone gocode
 git clone git@github.com:nsf/gocode.git /tmp/gocode
+
+# Copy the emacs lisp files to your to a directory which is in your 'load-path' in emacs. 
+cp /tmp/gocod/emacs/go-autocomplete.el ~/.dotfiles/emacs
+
 ```
 ***
 ##### 
