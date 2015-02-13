@@ -138,11 +138,13 @@ Add this line to the end of `~/.emacs.d/init.el`
 (ac-config-default)
 ```
 ***
-##### Install Auto completion gocode
-#Install the go library manually
+##### Install gocode auto completion plugin
+Install the go library manually
+```sh
 go get github.com/nsf/gocode
 # or update
 go get -u github.com/nsf/gocode
+```
 ***
 ##### 
 
