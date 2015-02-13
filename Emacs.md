@@ -24,11 +24,13 @@ C+k     : Kill/deletes the whole line, puts it into the clipboard.
 C+y     : Pastes whatever is in the clipboard at the cursor.  
 C+space : starts marking/highlighting a region.  
 M+w     : Copies this region into the clipboard.  
-C+w     : Cuts this region into the clipboard (deletes the region and copies it to clipboard)  
+C+w     : Cuts this region into the clipboard (deletes the region  
+          and copies it to clipboard)  
  
-#Saving a region involves hitting C-space to start selecting, and then  
-#hitting M-w or C-w to copy or cut it into the clipboard, and then  
-#hitting C-y to paste it. If you dont like the region you are selecting, hit C-g.  
+# Saving a region involves hitting C-space to start selecting, and then  
+# hitting M-w or C-w to copy or cut it into the clipboard, and then  
+# hitting C-y to paste it. If you dont like the region you are selecting,  
+# hit C-g.  
 C+g     : Always quits your command.  
 ```
   
