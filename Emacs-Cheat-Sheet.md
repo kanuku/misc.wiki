@@ -121,12 +121,8 @@ Open emacs configuration file `~/.emacs.d/init.el` and add:
 ```
 [How to install go support](http://tleyden.github.io/blog/2014/05/22/configure-emacs-as-a-go-editor-from-scratch/)  
 ***
-##### Auto completion plugin
+##### Install the general auto completion plugin
 ```sh
-#Install the go library manually
-go get github.com/nsf/gocode
-# or update
-go get -u github.com/nsf/gocode
 
 # Clone source 
 git clone git@github.com:auto-complete/auto-complete.git /tmp/auto-complete
@@ -141,7 +137,14 @@ Add this line to the end of `~/.emacs.d/init.el`
 (require 'auto-complete-config)
 (ac-config-default)
 ```
-
 ***
+##### Install Auto completion gocode
+#Install the go library manually
+go get github.com/nsf/gocode
+# or update
+go get -u github.com/nsf/gocode
+***
+##### 
+
 [Go Fast and easy](https://github.com/dominikh/go-mode.el)  
 [Installing autocomplete](https://github.com/nsf/gocode)
