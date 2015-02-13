@@ -92,3 +92,14 @@ M-x pwd   : Prints the working directory
 
   int a = 3;
       int b= 5; 
+
+
+##### Emacs configuration files
+
+```sh
+# This is the location on a mac
+~/.emacs.d/init.el
+# The path on other systems might be:
+~/.emacs
+
+```
