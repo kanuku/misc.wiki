@@ -63,23 +63,24 @@ C-x 3   : Will make a vertical cut and show a secundary window
 ***
 ##### Search commands:  
 ```sh 
-C-s     : searches forward as you type. Beware \n is not newline, it is C-j.  
+C-s       : searches forward as you type. Beware \n is not newline, it is C-j.  
 # When you are within a search, C-s will find the next occurrance. You can 
 # always hit C-g to quit the search and return where you were.
  
-M-C-s   : search a regexp  
+M-C-s     : search a regexp  
 # Again, hitting C-s while you are in regexp search will find the next 
 # occurance. C-g will quit and go back to where your cursors was.
  
-M-%     : searches and replaces.  
+M-%       : searches and replaces.  
  
-M-s o   : searches and show all the occurrence in an *Occur* buffer. 
-          You can click on the lines to jump to those lines.  
+M-s o     : searches and show all the occurrence in an *Occur* buffer. 
+            You can click on the lines to jump to those lines.  
  
-M-x grep: greps a pattern in the files you specify and shows the result in 
-          a *Grep* buffer. It is similar to 'occur' as you can click/enter 
-          on the lines to go to that file.  
-M-x rgrep: will recursively grep in a directory (all the files and subdirectories)  
+M-x grep  : greps a pattern in the files you specify and shows the result in 
+            a *Grep* buffer. It is similar to 'occur' as you can click/enter 
+            on the lines to go to that file.  
+M-x rgrep : will recursively grep in a directory (all the files and 
+           subdirectories)  
 ```
 ***
   
