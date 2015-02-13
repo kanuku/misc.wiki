@@ -106,5 +106,11 @@ M-x pwd   : Prints the working directory
 ##### Go with Emacs (writing go)
 
 [How to install go support](http://tleyden.github.io/blog/2014/05/22/configure-emacs-as-a-go-editor-from-scratch/)  
+
+```sh
+git clone git@github.com:dominikh/go-mode.el.git
+````
+
+
 [Go Fast and easy](https://github.com/dominikh/go-mode.el)  
 [Installing autocomplete](https://github.com/nsf/gocode)
