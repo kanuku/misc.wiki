@@ -110,7 +110,11 @@ M-x pwd   : Prints the working directory
 ```sh
 git clone git@github.com:dominikh/go-mode.el.git
 ````
-
+To install go-mode manually, place go-mode.el and go-mode-autoloads.el in a directory of your choice, add it to your load path and require 'go-mode-autoloads:  
+```sh
+(add-to-list 'load-path "/place/where/you/put/it/")
+(require 'go-mode-autoloads)
+```
 
 [Go Fast and easy](https://github.com/dominikh/go-mode.el)  
 [Installing autocomplete](https://github.com/nsf/gocode)
