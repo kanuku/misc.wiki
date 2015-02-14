@@ -104,59 +104,8 @@ M-x pwd   : Prints the working directory
 ```
 ***
 ##### Go support in Emacs
-```sh
-# To install go-mode manually, create and navigate to ~/.dofiles/emacs.  
-mkdir ~/.dofiles/emacs && cd ~/.dofiles/emacs
-
-# Clone dir
-git clone git@github.com:dominikh/go-mode.el.git /tmp/go-mode.el.repo/
-
-# Copy the Emac Lisp files into ~/.dofiles/emacs
-cp /tmp/go-mode.el.repo/*.el  ~/.dofiles/emacs
-````
-Now add the directory to the load path of Emacs, open emacs:  
-```sh
-(add-to-list 'load-path "~/.dofiles/emacs")
-(require 'go-mode-autoloads)
-```
+[Emacs](http://ergoemacs.org/emacs/emacs_package_system.html)
 [How to install go support](http://tleyden.github.io/blog/2014/05/22/configure-emacs-as-a-go-editor-from-scratch/)  
-***
-##### Install the general auto completion plugin
-```sh
-
-# Clone source 
-git clone git@github.com:auto-complete/auto-complete.git /tmp/auto-complete
-
-# Open emacs and execute [M-x load-file] and load this file:
-/tmp/auto-complete-1.2/etc/install.el
-```
-
-Add this line to the end of `~/.emacs.d/init.el`
-```sh
-(add-to-list 'load-path "~/.dotfiles/emacs")
-(require 'auto-complete-config)
-(ac-config-default)
-```
-***
-##### Install gocode auto completion plugin
-```sh
-# Install the go library manually
-go get github.com/nsf/gocode
-
-# or update
-go get -u github.com/nsf/gocode
-
-# Clone gocode
-git clone git@github.com:nsf/gocode.git /tmp/gocode
-
-# Copy the emacs lisp files to your to a directory which is in your 'load-path' in emacs. 
-cp /tmp/gocode/emacs/go-autocomplete.el ~/.dotfiles/emacs
-```
-Add this line to the end of `~/.emacs.d/init.el`
-```sh
-(require 'go-autocomplete)
-(require 'auto-complete-config)
-```
 ***
 ##### 
 
