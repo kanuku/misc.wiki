@@ -3,6 +3,7 @@
 Ctrl    : Control  
 M       : Esc
 Ctrl+G  : Cancel command
+F10     : Access Menu Bar
 ```
 ***
 ##### Managing files
