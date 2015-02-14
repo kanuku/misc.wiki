@@ -9,4 +9,12 @@
 /join docker
 ```
 
+##### Navigation
+```sh
+Fn + Shit + Up/Down
+```
 
+##### Messaging
+```sh
+
+```
