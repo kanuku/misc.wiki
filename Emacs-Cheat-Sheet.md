@@ -1,7 +1,8 @@
-##### Keys
+##### Command Keys
 ```sh
-Ctrl - Control  
-M - Esc
+Ctrl    : Control  
+M       : Esc
+Ctrl+G  : Cancel command
 ```
 ***
 ##### Managing files
