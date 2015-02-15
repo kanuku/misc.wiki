@@ -105,6 +105,12 @@ M-x pwd   : Prints the working directory
 
 ```
 ***
+##### Help commands
+```sh
+C-h k    : To find help for a key combination
+C-h f    : To find help for a function
+```
+***
 ##### Go support in Emacs
 [Emacs](http://ergoemacs.org/emacs/emacs_package_system.html)
 [How to install go support](http://tleyden.github.io/blog/2014/05/22/configure-emacs-as-a-go-editor-from-scratch/)  
