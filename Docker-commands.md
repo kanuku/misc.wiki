@@ -26,7 +26,7 @@ docker logs <containername>
 
 ***
 ```sh
-#### Extracting information from docker cli
-```
+#### Extracting image name from docker container
+
 docker inspect --format "{{ .Config.Image }}" container name
 ```
