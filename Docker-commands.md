@@ -1,4 +1,9 @@
-#### See how much space your docker container is using
+[how to delete images](https://docs.docker.com/reference/api/registry_api/)
+
+
+
+
+##### See how much space your docker container is using
 ```sh
 sudo du -d 2 -h /var/lib/docker/devicemapper | grep `docker inspect -f "{{.Id}}" fashion-advice-master`
 ```
