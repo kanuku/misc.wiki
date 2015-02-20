@@ -42,9 +42,9 @@ docker inspect --format "{{ .Config.Image }}" container name
 [Errors with device mapper when building without aufs](https://github.com/docker/docker/issues/9562)
 
 ```sh
-I switched from the default 'devicemapper' driver to 'aufs' and so far, no more problems..
+# I switched from the default 'devicemapper' driver to 'aufs' and so far, no more problems..
 sudo apt-get install linux-image-extra-$(uname -r) aufs-tools
 sudo service docker restart
 
-@ahromis @kytwb you should try using aufs and see if it clears it up for you. Would be good to have more data points on this..
+# @ahromis @kytwb you should try using aufs and see if it clears it up for you. Would be good to have more data points on this..
 ```
