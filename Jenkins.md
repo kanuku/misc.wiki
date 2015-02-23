@@ -5,6 +5,6 @@
 
 
 ```sh
-Grep logging from jenkins
+# Grep logging from jenkins
 tail -n 500 /var/log/messages | grep -i jenkins
 ```
