@@ -9,11 +9,15 @@
 /join docker
 ```
 
-##### Navigation
+##### Navigation page
 ```sh
 Fn + Shit + Up/Down
 ```
 
+##### Navigation Window
+```sh
+Alt + Left or Alt + Right
+```
 ##### Messaging
 ```sh
 
