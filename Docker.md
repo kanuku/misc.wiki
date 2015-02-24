@@ -47,5 +47,5 @@ sudo apt-get install linux-image-extra-$(uname -r) aufs-tools
 sudo service docker restart
 
 # @ahromis @kytwb you should try using aufs and see if it clears it up for you. 
-Would be good to have more data points on this..
+# Would be good to have more data points on this..
 ```
