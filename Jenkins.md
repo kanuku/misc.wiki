@@ -8,3 +8,15 @@
 # Grep logging from jenkins
 tail -n 500 /var/log/messages | grep -i jenkins
 ```
+
+###### Shutting down or restarting gracefully
+```sh
+# Shutdown
+http://[jenkins-server]/safeExit
+
+# Restart
+http://your-jenkins/safeRestart
+
+# Reload configurations
+http://your-jenkins/reload
+```
