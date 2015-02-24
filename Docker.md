@@ -46,5 +46,6 @@ docker inspect --format "{{ .Config.Image }}" container name
 sudo apt-get install linux-image-extra-$(uname -r) aufs-tools
 sudo service docker restart
 
-# @ahromis @kytwb you should try using aufs and see if it clears it up for you. Would be good to have more data points on this..
+# @ahromis @kytwb you should try using aufs and see if it clears it up for you. 
+Would be good to have more data points on this..
 ```
