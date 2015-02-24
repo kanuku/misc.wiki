@@ -12,10 +12,12 @@ tail -n 500 /var/log/messages | grep -i jenkins
 ###### Shutting down or restarting gracefully
 ```sh
 # Shutdown
-http://[jenkins-server]/safeExit
+http://your-jenkins/safeExit
+http://your-jenkins/exit
 
 # Restart
 http://your-jenkins/safeRestart
+http://your-jenkins/restart
 
 # Reload configurations
 http://your-jenkins/reload
