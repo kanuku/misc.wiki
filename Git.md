@@ -1,1 +1,1 @@
-(Git)[http://www.sbf5.com/~cduan/technical/git/git-1.shtml]
+[Git](http://www.sbf5.com/~cduan/technical/git/git-1.shtml)
