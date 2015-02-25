@@ -24,4 +24,4 @@ Alt + Left or Alt + Right
 ```
 
 
-(Registering user)[https://freenode.net/faq.shtml#gettinghelp]
+[Registering user](https://freenode.net/faq.shtml#gettinghelp)
