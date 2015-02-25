@@ -22,3 +22,6 @@ Alt + Left or Alt + Right
 ```sh
 
 ```
+
+
+(Registering user)[https://freenode.net/faq.shtml#gettinghelp]
