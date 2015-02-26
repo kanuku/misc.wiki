@@ -18,10 +18,15 @@ Fn + Shit + Up/Down
 ```sh
 Alt + Left or Alt + Right
 ```
-##### Messaging
+##### Register
 ```sh
-
+/msg NickServ REGISTER password youremail@example.com
 ```
 
+
+##### Login
+```sg
+/msg NickServ IDENTIFY username password
+```
 
 [Registering user](https://freenode.net/faq.shtml#registering)
