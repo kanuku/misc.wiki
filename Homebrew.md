@@ -9,6 +9,7 @@ brew tap homebrew/boneyard
 
 # now you can do 
 brew versions maven
+
 # And should result in:
 3.2.5    git checkout 7a4f9fc /usr/local/Library/Formula/maven.rb
 3.2.3    git checkout 941f311 /usr/local/Library/Formula/maven.rb
