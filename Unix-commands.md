@@ -27,3 +27,7 @@ usermod -aG developers jan
 # Delete user with home directory
 userdel -r username
 ```
+
+
+
+(chmod)[http://support.hostgator.com/articles/cpanel/how-to-change-permissions-chmod-of-a-file]
