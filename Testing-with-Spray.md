@@ -1,7 +1,9 @@
 
+##### Test non empty result
 ```scala
-// Test non empty result
- Get("/v1/search") ~> searchRoute ~> check {
-        marshal(entity) === Test.result
- }
+    "Search [GET /v1/search] nonEmpty" in {
+      Get("/v1/search") ~> searchRoute ~> check {
+        body.nonEmpty
+      }
+    }
 ```
