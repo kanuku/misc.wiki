@@ -1,4 +1,5 @@
 
+[Working with nested paths](http://stackoverflow.com/questions/22099021/spray-routing-multiple-depth-paths)
 
 ```scala
 # Test non empty result
