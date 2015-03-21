@@ -4,4 +4,4 @@
 
 
 #### [Orthogonal](http://twitter.github.io/effectivescala/#Object oriented programming-Traits)
-#### [Sentinels or Unifying types.](http://stackoverflow.com/questions/24216788/whats-the-purpose-of-an-empty-trait-in-scala)
+#### [Sentinels and Unifying types.](http://stackoverflow.com/questions/24216788/whats-the-purpose-of-an-empty-trait-in-scala)
