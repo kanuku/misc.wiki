@@ -1,5 +1,5 @@
 [how to delete images](https://docs.docker.com/reference/api/registry_api/)
-
+[15 docker tips](http://www.centurylinklabs.com/15-quick-docker-tips/)
 
 
 
