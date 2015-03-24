@@ -24,6 +24,9 @@ usermod -aG developers jan
 
 ##### Users
 ```sh
+# List all users
+cat /etc/passwd
+
 # Delete user with home directory
 userdel -r username
 ```
