@@ -36,6 +36,11 @@ docker logs <containername>
 docker inspect --format "{{ .Config.Image }}" container name
 ```
 
+```sh
+# Get in the machine
+docker run -i -t -entrypoint="/bin/bash" postgres
+```
+
 
 
 #### Known problems
