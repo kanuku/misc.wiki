@@ -22,6 +22,8 @@ rm .boot2docker/boot2docker.iso
 ```sh
 #### To log into the container
 docker exec -it <container_name> bash
+# Or
+docker run -i -t -entrypoint="/bin/bash" postgres
 ```
 ***
 ```sh
@@ -35,13 +37,6 @@ docker logs <containername>
 
 docker inspect --format "{{ .Config.Image }}" container name
 ```
-
-```sh
-# Get in the machine
-docker run -i -t -entrypoint="/bin/bash" postgres
-```
-
-
 
 #### Known problems
 [Errors with device mapper when building without aufs](https://github.com/docker/docker/issues/9562)
