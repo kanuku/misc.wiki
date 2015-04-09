@@ -9,7 +9,7 @@ https://github.com/swagger-api/swagger-core/tree/v1.3.12/samples/scala-play2
 
 ###### Create the project
 ```sh
-# Create dummy project
+# Create a dummy project
 $ > activator new tutorial play-scala
 ```
 
