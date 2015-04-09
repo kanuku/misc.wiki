@@ -46,7 +46,7 @@ libraryDependencies ++= Seq(
 
 
 ###### Open http a route to Swagger-api
-```scala
+```sh
 # Add next line to conf/routes file
 GET     /api-docs               controllers.ApiHelpController.getResources
 ```
