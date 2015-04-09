@@ -25,7 +25,7 @@ $ > cp -r swagger-ui/dist tutorial/public/swagger
 $ > cp swagger-ui/dist/index.html tutorial/app/views/swagger.scala.html
 ```
 
-###### Include library 
+###### Include swagger-play2 library 
 ```scala
 name := """tutorial"""
 
