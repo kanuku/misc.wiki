@@ -1,24 +1,24 @@
-
-
 [link to example](https://github.com/swagger-api/swagger-core/tree/v1.3.12/samples/scala-play2)
 
 
-### Integrating play 2.3.x with swagger-ui
-
-###### Create a new project
+### 1. Create a new project
 ```sh
 $ > activator new tutorial play-scala
 ```
-
-###### Include swagger-ui in the project
+***
+### 2. Include swagger-ui in the project
+###### Checkout swagger-ui project 
 ```sh
-# Step 1: Checkout swagger-ui project
 $ > git clone git@github.com:swagger-api/swagger-ui.git
-
-# Step 2: Checkout swagger-ui project
+```
+###### Copy swagger-ui folder project
+```sh
 $ > cp -r swagger-ui/dist tutorial/public/swagger
+```
 
-# Step 3: Checkout swagger-ui project
+
+###### Checkout swagger-ui project
+```sh
 $ > cp swagger-ui/dist/index.html tutorial/app/views/swagger.scala.html
 ```
 
@@ -41,13 +41,12 @@ libraryDependencies ++= Seq(
 # Add next line to conf/routes file
 GET     /api-docs               controllers.ApiHelpController.getResources
 ```
+***
 
-
-###### Add a new repository endpoint
+### 3. Add a new repository endpoint
 
 ```sh
 # Step 1: Create file app/controllers/Repository.scala
 $ > touch tutorial/app/controllers/Repository.scala
 ```
 ###### Add [this content](https://gist.github.com/kanuku/69793d19805837a4a5a6) to the file app/controllers/Repository.scala  
-
