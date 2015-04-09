@@ -1,23 +1,23 @@
 [link to example](https://github.com/swagger-api/swagger-core/tree/v1.3.12/samples/scala-play2)
 
 
-### 1. Create a new project
+#### 1. Create a new project
 ```sh
 $ > activator new tutorial play-scala
 ```
 ***
-### 2. Include swagger-ui in the project
+#### 2. Include swagger-ui in the project
 ###### Checkout swagger-ui project 
 ```sh
 $ > git clone git@github.com:swagger-api/swagger-ui.git
 ```
-###### Copy swagger-ui folder project
+###### Copy swagger-ui dist folder to project
 ```sh
 $ > cp -r swagger-ui/dist tutorial/public/swagger
 ```
 
 
-###### Checkout swagger-ui project
+###### Create swagger landing page in the project
 ```sh
 $ > cp swagger-ui/dist/index.html tutorial/app/views/swagger.scala.html
 ```
@@ -43,10 +43,9 @@ GET     /api-docs               controllers.ApiHelpController.getResources
 ```
 ***
 
-### 3. Add a new repository endpoint
-
+#### 3. Add a new repository endpoint
+###### Create file tutorial/app/controllers/Repository.scala
 ```sh
-# Step 1: Create file app/controllers/Repository.scala
 $ > touch tutorial/app/controllers/Repository.scala
 ```
 ###### Add [this content](https://gist.github.com/kanuku/69793d19805837a4a5a6) to the file app/controllers/Repository.scala  
