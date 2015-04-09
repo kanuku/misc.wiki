@@ -53,6 +53,8 @@ $ > touch tutorial/app/controllers/Repository.scala
 ###### Open a route to this new endpoint
 ```sh
 # Add next line to conf/routes file
-GET     /api-docs               controllers.ApiHelpController.getResources
+GET   /v1/repositories               controllers.Repository.list
+GET   /api-docs/v1/repositories      controllers.ApiHelpController.getResource(path = "/v1/repositories")
+
 ```
 
