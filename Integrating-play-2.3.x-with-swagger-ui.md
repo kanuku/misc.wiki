@@ -36,7 +36,7 @@ libraryDependencies ++= Seq(
 ```
 
 
-###### Open http a route to Swagger-api
+###### Open a route to Swagger-api
 ```sh
 # Add next line to conf/routes file
 GET     /api-docs               controllers.ApiHelpController.getResources
@@ -49,3 +49,10 @@ GET     /api-docs               controllers.ApiHelpController.getResources
 $ > touch tutorial/app/controllers/Repository.scala
 ```
 ###### Add [this content](https://gist.github.com/kanuku/69793d19805837a4a5a6) to the file app/controllers/Repository.scala  
+
+###### Open a route to this new endpoint
+```sh
+# Add next line to conf/routes file
+GET     /api-docs               controllers.ApiHelpController.getResources
+```
+
