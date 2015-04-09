@@ -25,4 +25,20 @@ $ > cp -r swagger-ui/dist tutorial/public/swagger
 $ > cp swagger-ui/dist/index.html tutorial/app/views/swagger.scala.html
 ```
 
+###### Include library 
+```scala
+name := """tutorial"""
 
+version := "1.0-SNAPSHOT"
+
+lazy val root = (project in file(".")).enablePlugins(PlayScala)
+
+scalaVersion := "2.11.1"
+
+libraryDependencies ++= Seq(
+  jdbc,
+  anorm,
+  cache,
+  ws,
+  "com.wordnik"     %% "swagger-play2"       % "1.3.12"
+)```
