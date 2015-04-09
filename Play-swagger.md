@@ -1,8 +1,6 @@
 
 
-https://github.com/swagger-api/swagger-core/tree/v1.3.12/samples/scala-play2
-
-
+[link to example](https://github.com/swagger-api/swagger-core/tree/v1.3.12/samples/scala-play2)
 
 
 ### Integrating play 2.3.x with swagger-ui
@@ -49,3 +47,20 @@ libraryDependencies ++= Seq(
 # Add next line to conf/routes file
 GET     /api-docs               controllers.ApiHelpController.getResources
 ```
+
+
+##### Add a new repository endpoint
+
+```sh
+# Step 1: Create file app/controllers/Repository.scala
+$ > touch app/controllers/Repository.scala
+```
+
+
+```scala
+# Add this content to the file app/controllers/Repository.scala
+
+```
+
+
+
