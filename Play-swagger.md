@@ -7,9 +7,8 @@ https://github.com/swagger-api/swagger-core/tree/v1.3.12/samples/scala-play2
 
 # Integrating play 2.3.x with swagger-ui
 
-###### Create the project
+###### Create a new project
 ```sh
-# Create a dummy project
 $ > activator new tutorial play-scala
 ```
 
