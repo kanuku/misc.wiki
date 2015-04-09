@@ -42,3 +42,10 @@ libraryDependencies ++= Seq(
   ws,
   "com.wordnik"     %% "swagger-play2"       % "1.3.12"
 )```
+
+
+###### Open http a route to Swagger-api
+```scala
+# Add this to conf/route
+GET     /api-docs               controllers.ApiHelpController.getResources
+```
