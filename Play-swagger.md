@@ -20,6 +20,9 @@ $ > git clone git@github.com:swagger-api/swagger-ui.git
 
 # Step 2: Checkout swagger-ui project
 $ > cp -r swagger-ui/dist tutorial/public/swagger
+
+# Step 3: Checkout swagger-ui project
+$ > cp swagger-ui/dist/index.html tutorial/app/views/swagger.scala.html
 ```
 
 
