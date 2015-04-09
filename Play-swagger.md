@@ -22,24 +22,7 @@ $ > cp -r swagger-ui/dist tutorial/public/swagger
 $ > cp swagger-ui/dist/index.html tutorial/app/views/swagger.scala.html
 ```
 
-###### Include swagger-play2 library 
-```scala
-name := """tutorial"""
-
-version := "1.0-SNAPSHOT"
-
-lazy val root = (project in file(".")).enablePlugins(PlayScala)
-
-scalaVersion := "2.11.1"
-
-libraryDependencies ++= Seq(
-  jdbc,
-  anorm,
-  cache,
-  ws,
-  "com.wordnik"     %% "swagger-play2"       % "1.3.12"
-)
-```
+###### Include swagger-play2 library into the project like [this](https://gist.github.com/kanuku/73eb42e7c1ccc25dbafa).
 
 
 ###### Open http a route to Swagger-api
