@@ -59,6 +59,7 @@ $ > touch tutorial/app/controllers/Repository.scala
 
 ```scala
 # Add this content to the file app/controllers/Repository.scala
+package controllers
 
 import play.api.mvc.Action
 import play.api.mvc.Controller
@@ -122,6 +123,5 @@ trait JsonModel {
 }
 
 ```
-
 
 
