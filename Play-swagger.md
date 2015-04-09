@@ -13,7 +13,7 @@ https://github.com/swagger-api/swagger-core/tree/v1.3.12/samples/scala-play2
 $ > activator new tutorial play-scala
 ```
 
-##### Include swagger-ui in the project
+###### Include swagger-ui in the project
 ```sh
 # Step 1: Checkout swagger-ui project
 $ > git clone git@github.com:swagger-api/swagger-ui.git
