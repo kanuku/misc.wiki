@@ -49,11 +49,11 @@ GET     /api-docs               controllers.ApiHelpController.getResources
 ```
 
 
-##### Add a new repository endpoint
+###### Add a new repository endpoint
 
 ```sh
 # Step 1: Create file app/controllers/Repository.scala
 $ > touch tutorial/app/controllers/Repository.scala
 ```
-Add [this content](https://gist.github.com/kanuku/69793d19805837a4a5a6) to the file app/controllers/Repository.scala  
+###### Add [this content](https://gist.github.com/kanuku/69793d19805837a4a5a6) to the file app/controllers/Repository.scala  
 
