@@ -17,9 +17,15 @@ $ > cp -r swagger-ui/dist tutorial/public/swagger
 ```
 
 
-###### Create swagger landing page in the project
+###### Copy the default swagger landing page to the project
 ```sh
 $ > cp swagger-ui/dist/index.html tutorial/app/views/swagger.scala.html
+```
+
+###### Change the swagger landing page `tutorial/app/views/swagger.scala.html`
+```sh
+# Add this line to the top of the beginning of the file
+@import play.api.Play.current
 ```
 
 ###### Include swagger-play2 library into the project like [this](https://gist.github.com/kanuku/73eb42e7c1ccc25dbafa):
