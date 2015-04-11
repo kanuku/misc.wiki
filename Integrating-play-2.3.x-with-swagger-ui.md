@@ -1,5 +1,5 @@
 [link to example](https://github.com/swagger-api/swagger-core/tree/v1.3.12/samples/scala-play2)
-
+[Annotations-documentation](https://github.com/swagger-api/swagger-core/wiki/Java-JAXRS-Quickstart)
 
 #### 1. Create a new project
 ```sh
