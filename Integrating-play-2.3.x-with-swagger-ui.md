@@ -1,5 +1,5 @@
 [Tut 1](https://github.com/swagger-api/swagger-core/tree/v1.3.12/samples/scala-play2)  
-[Tut 2](http://queirozf.com/entries/using-swagger-api-docs-with-play-2-scala-examples-reference)
+[Tut 2](http://queirozf.com/entries/using-swagger-api-docs-with-play-2-scala-examples-reference)  
 [Annotations-documentation](https://github.com/swagger-api/swagger-core/wiki/Java-JAXRS-Quickstart)
 
 #### 1. Create a new project
