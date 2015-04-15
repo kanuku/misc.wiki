@@ -1,7 +1,7 @@
 [Tut 1](https://github.com/swagger-api/swagger-core/tree/v1.3.12/samples/scala-play2)  
 [Tut 2](http://queirozf.com/entries/using-swagger-api-docs-with-play-2-scala-examples-reference)  
-[Annotations-documentation](https://github.com/swagger-api/swagger-core/wiki/Java-JAXRS-Quickstart)
-
+[Annotations-documentation](https://github.com/swagger-api/swagger-core/wiki/Java-JAXRS-Quickstart)  
+[How-to create a Hateos-client](http://jamesadam.me/blog/getting-scala-hateoas-and-json-to-work-together/)  
 #### 1. Create a new project
 ```sh
 $ > activator new tutorial play-scala
