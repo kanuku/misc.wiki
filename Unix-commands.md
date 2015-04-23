@@ -31,6 +31,10 @@ cat /etc/passwd
 userdel -r username
 ```
 
+#### Find filename
+```sh
+find . -name '*oute*.class'
+```
 
 
 [chmod](http://support.hostgator.com/articles/cpanel/how-to-change-permissions-chmod-of-a-file)
