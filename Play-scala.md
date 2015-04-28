@@ -66,5 +66,7 @@ $ > touch tutorial/app/controllers/Repository.scala
 # Add next line to conf/routes file
 GET   /v1/repositories               controllers.Repository.list
 GET   /api-docs/v1/repositories      controllers.ApiHelpController.getResource(path = "/v1/repositories")
-
 ```
+###### Mocking objects
+
+[How to mock WS Client from play](http://stackoverflow.com/questions/25293758/how-to-mock-a-scala-singleton-object)
