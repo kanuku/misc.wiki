@@ -47,7 +47,7 @@ docker run jenkins cat /etc/lsb-release
 ***
 [How to upgrade](https://docs.master.dockerproject.com/installation/ubuntulinux/#upgrade-docker)
 ```sh
-Upgrading docker to latest release
+# Upgrading docker to latest release
  wget -qO- https://get.docker.com/ | sh
 
 ```
