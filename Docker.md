@@ -42,7 +42,7 @@ docker inspect --format "{{ .Config.Image }}" container name
 
 ```sh
 ##### Find out which docker version created the image
-docker run raring cat /etc/lsb-release
+docker run jenkins cat /etc/lsb-release
 ```
 ***
 #### Known problems
