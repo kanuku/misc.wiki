@@ -3,8 +3,9 @@
 
 
 
-##### See how much space your docker container is using
+
 ```sh
+##### See how much space your docker container is using
 sudo du -d 2 -h /var/lib/docker/devicemapper | grep `docker inspect -f "{{.Id}}" fashion-advice-master`
 ```
 ***
@@ -37,12 +38,13 @@ docker logs <containername>
 
 docker inspect --format "{{ .Config.Image }}" container name
 ```
+***
 
-##### Find out which docker version created the image
 ```sh
+##### Find out which docker version created the image
 docker run raring cat /etc/lsb-release
 ```
-
+***
 #### Known problems
 [Errors with device mapper when building without aufs](https://github.com/docker/docker/issues/9562)
 
