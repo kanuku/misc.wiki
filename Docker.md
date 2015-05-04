@@ -45,6 +45,14 @@ docker inspect --format "{{ .Config.Image }}" container name
 docker run jenkins cat /etc/lsb-release
 ```
 ***
+[How to upgrade](https://docs.master.dockerproject.com/installation/ubuntulinux/#upgrade-docker)
+```sh
+Upgrading docker to latest release
+ wget -qO- https://get.docker.com/ | sh
+
+```
+
+
 #### Known problems
 [Errors with device mapper when building without aufs](https://github.com/docker/docker/issues/9562)
 
