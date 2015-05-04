@@ -38,6 +38,11 @@ docker logs <containername>
 docker inspect --format "{{ .Config.Image }}" container name
 ```
 
+##### Find out which docker version created the image
+```sh
+docker run raring cat /etc/lsb-release
+```
+
 #### Known problems
 [Errors with device mapper when building without aufs](https://github.com/docker/docker/issues/9562)
 
