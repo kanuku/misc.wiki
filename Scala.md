@@ -23,4 +23,5 @@ foldLeft
 foldRight
 
 ```
-
+##### SCala test
+[Testing in parallel](http://stackoverflow.com/questions/20925352/scalatest-assert-exceptions-in-failed-futures-non-blocking)
