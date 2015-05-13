@@ -12,6 +12,7 @@ Partial Functions have a flaw, they don't
 
 ```
 
+[folds and maps, right and left](http://oldfashionedsoftware.com/2009/07/30/lots-and-lots-of-foldleft-examples/)
 
 #### Collections Methods
 ```scala
