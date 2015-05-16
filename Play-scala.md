@@ -4,7 +4,8 @@
 [How-to create a Hateos-client](http://jamesadam.me/blog/getting-scala-hateoas-and-json-to-work-together/)  
 [create-play-module](http://fizzed.com/blog/2013/07/play-framework-module-maven-central)  
 [play-http-client](https://www.playframework.com/documentation/2.3.x/ScalaWS)  
-[Handling url parameters](http://stackoverflow.com/questions/16301211/handling-freeform-get-url-parameters-in-play-2-routing)
+[Handling url parameters](http://stackoverflow.com/questions/16301211/handling-freeform-get-url-parameters-in-play-2-routing)  
+[play-json](http://mandubian.com/2012/10/01/unveiling-play-2-dot-1-json-api-part2-writes-format-combinators/)
  
 #### 1. Create a new project
 ```sh
