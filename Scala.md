@@ -34,11 +34,11 @@ foldRight
 
 ```sh
 ############################ OPTION ############################
-Option basically means that a value can be absent and is mostly used
-as a wrapper around the returning type of a method. 
-For example when looking up a value in a database the result could be empty. 
-In this case you should avoid returning null here or throwing an NotFound exception. 
-In Scala you will typically use the Option[T] type, returning Some(value) when the 
+Option basically means that a value can be absent and is mostly used as a 
+wrapper around the returning type of a method. For example when looking up 
+a value in a database the result could be empty. In this case you should 
+avoid returning null here or throwing an NotFound exception. In Scala you 
+will typically use the Option[T] type, returning Some(value) when the 
 value is found and None when the value is absent.
 ```
 
