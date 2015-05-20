@@ -28,10 +28,11 @@ foldRight
 
 
 
-### OPTIONS TRY AND EITHER
+##### OPTIONS TRY AND EITHER
 
-#### Option
+
 ```
+#### OPTION
 A special type of error that can occur is the absence of some value. 
 For example when looking up a value in a database or a List you can 
 use the find method. When implementing this in Java the common solution 
