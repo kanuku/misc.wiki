@@ -41,3 +41,16 @@ found or to throw some version of the NotFound exception. In Scala you
 will typically use the Option[T] type, returning Some(value) when the 
 value is found and None when the value is absent.
 ```
+
+
+[blog](http://blog.xebia.com/2015/02/18/try-option-or-either/)
+```sh
+############################ OPTION ############################
+A special type of error that can occur is the absence of some value. 
+For example when looking up a value in a database or a List you can 
+use the find method. When implementing this in Java the common solution 
+(at least until Java 7) would be to return null when a value cannot be 
+found or to throw some version of the NotFound exception. In Scala you 
+will typically use the Option[T] type, returning Some(value) when the 
+value is found and None when the value is absent.
+```
