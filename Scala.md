@@ -10,7 +10,7 @@ isDefinedAt
 Partial Functions have a flaw, they don't 
 
 
-```sh
+```
 
 [folds and maps, right and left](http://oldfashionedsoftware.com/2009/07/30/lots-and-lots-of-foldleft-examples/)
 
@@ -31,7 +31,7 @@ foldRight
 ##### OPTIONS TRY AND EITHER
 
 
-```
+```sh
 #### OPTION
 A special type of error that can occur is the absence of some value. 
 For example when looking up a value in a database or a List you can 
