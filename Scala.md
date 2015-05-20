@@ -32,7 +32,7 @@ foldRight
 
 [blog](http://blog.xebia.com/2015/02/18/try-option-or-either/)
 
-```sh
+```scala
 ############################ OPTION ############################
 Option basically means that a value can be absent and is mostly used as a 
 wrapper around the returning type of a method. 
