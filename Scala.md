@@ -23,10 +23,11 @@ foldLeft
 foldRight
 
 ```
-##### SCala test
+##### Scala test
 [Testing in parallel](http://stackoverflow.com/questions/20925352/scalatest-assert-exceptions-in-failed-futures-non-blocking)
 
-
+Testing with Futures
+[Examples](http://stackoverflow.com/questions/27750244/how-to-test-methods-that-return-future)
 
 ##### OPTIONS TRY AND EITHER
 
