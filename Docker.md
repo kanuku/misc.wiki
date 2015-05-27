@@ -74,6 +74,7 @@ may fail without SSL certificate support. Restart docker with an
 
 For boot2docker 1.3.1 for example, add 
 EXTRA_ARGS="--insecure-registry 192.168.59.103:5000" to 
-/var/lib/boot2docker/profile and restart docker with sudo /etc/init.d/docker restart.
+/var/lib/boot2docker/profile and restart docker with sudo 
+/etc/init.d/docker restart.
 ```
 
