@@ -65,12 +65,13 @@ sudo service docker restart
 # Would be good to have more data points on this..
 ```
 
-#### Insecure registry
-```
+#### Insecure registry  
 [Info from here](http://docs.deis.io/en/latest/contributing/hacking/)  
+```
+For Docker 1.3.1 and later, docker push to this development registry 
+may fail without SSL certificate support. Restart docker with an --insecure-registry flag.
 
-For Docker 1.3.1 and later, docker push to this development registry may fail without SSL certificate support. Restart docker with an --insecure-registry flag.
-
-For boot2docker 1.3.1 for example, add EXTRA_ARGS="--insecure-registry 192.168.59.103:5000" to /var/lib/boot2docker/profile and restart docker with sudo /etc/init.d/docker restart.
+For boot2docker 1.3.1 for example, add EXTRA_ARGS="--insecure-registry 192.168.59.103:5000" to 
+/var/lib/boot2docker/profile and restart docker with sudo /etc/init.d/docker restart.
 ```
 
