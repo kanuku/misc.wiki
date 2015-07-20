@@ -78,3 +78,16 @@ EXTRA_ARGS="--insecure-registry 192.168.59.103:5000" to
 /etc/init.d/docker restart.
 ```
 
+
+#### Certificate gets invalidated for certain IP
+[solution from here](https://github.com/docker/machine/issues/531)
+```sh
+
+$ docker ps
+An error occurred trying to connect: Get https://192.168.59.103:2376/v1.19/images/json: x509: certificate is valid for 127.0.0.1, 10.0.2.15, not 192.168.59.103
+
+## Fix it with
+$ boot2docker ssh 'sudo /etc/init.d/docker restart'
+```
+
+
