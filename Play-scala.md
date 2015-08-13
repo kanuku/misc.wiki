@@ -74,5 +74,5 @@ GET   /api-docs/v1/repositories      controllers.ApiHelpController.getResource(p
 
 
 
-###### play-json
+#### play-json
 [Handling json errors gracefully](https://www.playframework.com/documentation/2.3.x/ScalaJson#Using-validation)
