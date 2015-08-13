@@ -71,3 +71,8 @@ GET   /api-docs/v1/repositories      controllers.ApiHelpController.getResource(p
 ###### Mocking objects
 
 [How to mock WS Client from play](http://stackoverflow.com/questions/25293758/how-to-mock-a-scala-singleton-object)
+
+
+
+###### Handling json errors gracefully (play-json)
+[play-json-validation](https://www.playframework.com/documentation/2.3.x/ScalaJson#Using-validation)
