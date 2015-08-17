@@ -90,4 +90,4 @@ An error occurred trying to connect: Get https://192.168.59.103:2376/v1.19/image
 $ boot2docker ssh 'sudo /etc/init.d/docker restart'
 ```
 
-
+ssh -i cd-jenkinses.pem ubuntu@10.144.115.117
