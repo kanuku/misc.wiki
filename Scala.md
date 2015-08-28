@@ -57,17 +57,20 @@ value is found and None when the value is absent or an Error occured which
 the client doesn't need to know of.
 ```
 
+***
 
-#### Covariance
-**Covariance, Invariance and Contranvariance** is about certain rules or guarantees related to:  
- * The relationship between types and subtypes
- * Conversion of one type to another
- * How those rules should be applied in a programming language
+### Category Theory
+The category theory is an algebraic structure that is applied in programming languages to describe entities and their relations. 
+When expressed in programming languages, this theory describes certain rules and or guarantees related to:  
+ * The association between types and subtypes
+ * The convertion of one type to another, i.e: conversion of a subtype to its supertype
+ * How to compose those relations between types or conversion from one type to another
 
-The theory behind it is called **category** and is an algebraic structure that makes this [category](https://en.wikipedia.org/wiki/Category_%28mathematics%29)
-This 
+#### Why is this necessary in programming languages?
+Yes, unfortunately it is. Thanks to this this and other complex theories you are able to 
 
-##### Functors
+
+####### Functors
 
 
 ##### Covariant
