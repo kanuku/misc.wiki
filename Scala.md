@@ -56,3 +56,19 @@ will typically use the Option[T] type, returning Some(value) when the
 value is found and None when the value is absent or an Error occured which
 the client doesn't need to know of.
 ```
+
+
+#### Covariance
+**Covariance, Invariance and Contranvariance** is about certain rules or guarantees related to:  
+ * The relationship between types and subtypes
+ * Conversion of one type to another
+ * How those rules should be applied in a programming language
+
+The theory behind it is called **category** and is an algebraic structure that makes this [category](https://en.wikipedia.org/wiki/Category_%28mathematics%29)
+This 
+
+##### Functors
+
+
+##### Covariant
+Arrays in Java are covariant because
