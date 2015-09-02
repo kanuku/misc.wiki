@@ -12,6 +12,6 @@ target/scala-2.11/twirl/main
 ```sh
 javax.inject.Inject
 org.scalatest.conccurrent.Futures (Type)
-org.mockito.Matchers
-org.mockito.Mockito
+org.mockito.Matchers._
+org.mockito.Mockito._
 ```
