@@ -76,3 +76,12 @@ GET   /api-docs/v1/repositories      controllers.ApiHelpController.getResource(p
 
 #### play-json
 [Handling json errors gracefully](https://www.playframework.com/documentation/2.3.x/ScalaJson#Using-validation)
+
+###### Handling default json object
+```scala
+....
+(( JsPath \ "commitId" ) Reads.read[String])
+and Reads.pure(None)
+and Reads.pure("shop-ui")
+....
+```
