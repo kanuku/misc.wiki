@@ -1,3 +1,4 @@
+[Best Configuration resource](https://github.com/playframework/playframework/blob/5d7adcbc246323310f6c9a9ef26555902e0ba3dc/documentation/manual/detailedTopics/configuration/Configuration.md)
 [Tut 1](https://github.com/swagger-api/swagger-core/tree/v1.3.12/samples/scala-play2)  
 [Tut 2](http://queirozf.com/entries/using-swagger-api-docs-with-play-2-scala-examples-reference)  
 [Annotations-documentation](https://github.com/swagger-api/swagger-core/wiki/Java-JAXRS-Quickstart)  
