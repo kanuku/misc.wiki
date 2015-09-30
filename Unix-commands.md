@@ -37,4 +37,9 @@ find . -name '*oute*.class'
 ```
 
 
+##### Copy hidden files and folders only
+```sh
+cp -r /home/<user>/.[^.]* /home/<user>/backup_hidden/
+```
+
 [chmod](http://support.hostgator.com/articles/cpanel/how-to-change-permissions-chmod-of-a-file)
