@@ -31,11 +31,17 @@ cat /etc/passwd
 userdel -r username
 ```
 
-#### Find filename
+##### Find filename
 ```sh
 find . -name '*oute*.class'
 ```
 
+##### Synchronize folder
+```sh
+rsync -a source dest
+```
+
+***
 
 ##### Copy hidden files and folders only
 ```sh
@@ -46,13 +52,13 @@ cp -r /home/<user>/.[^.]* /home/<user>/backup_hidden/
 
 
 
-#### Uploading files to host
+##### Uploading files to host
 ```sh
 scp -r test.tgz ubuntu@10.144.106.240:/tmp/
 ```
 
 ***
-#### Archiving with tar
+##### Archiving with tar
 
 ```sh
 # Compress everything in the current directory
@@ -73,7 +79,7 @@ tar zxvf server-farm-credentials.tgz
 
 ***
 
-#### Archiving with zip
+##### Archiving with zip
 Create zip file from current dir
 ```sh
 zip -r settings.zip .
