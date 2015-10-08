@@ -15,3 +15,11 @@ Please enter your SAML password: password
 mai login 
 ```
 ***
+###### Zign
+
+```sh
+#Change the authentication provider url
+
+edit file .config/zign/zign.yaml  
+{url: 'https://token.auth.company.com/access_token'}
+```
