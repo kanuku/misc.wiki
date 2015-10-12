@@ -92,4 +92,9 @@ unzip -l settings.zip
 Unzip file
 ```sh
 unzip settings.zip
+```  
+
+Get size of directory
+```sh
+du -sh directory_name
 ```
