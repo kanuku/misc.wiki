@@ -98,3 +98,9 @@ Get size of directory
 ```sh
 du -sh directory_name
 ```
+
+***
+
+##### GPG Encryption
+
+[hos to manage them](https://fedoraproject.org/wiki/Creating_GPG_Keys)
