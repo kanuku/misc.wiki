@@ -103,4 +103,4 @@ du -sh directory_name
 
 ##### GPG Encryption
 
-[hos to manage them](https://fedoraproject.org/wiki/Creating_GPG_Keys)
+[hos to manage it?](https://fedoraproject.org/wiki/Creating_GPG_Keys)
