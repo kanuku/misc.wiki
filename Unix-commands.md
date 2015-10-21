@@ -101,6 +101,10 @@ du -sh directory_name
 
 ***
 
+##### How to replace boot with an old kernel
+[see here](http://statusq.org/archives/2012/10/24/4584/)
+***
+
 ##### GPG Encryption
 
 [how to manage it?](https://fedoraproject.org/wiki/Creating_GPG_Keys)
