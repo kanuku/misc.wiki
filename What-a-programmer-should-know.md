@@ -7,6 +7,7 @@
 ##### Know when to Hold'm and when to Fold'm
 Throwing exceptions should be avoided when possible. But it is really hard to know when to hold' m and when to throw'm. 
 Consider
+* What is the program for? For a Library, Server side, frontend?
 * The architecture where you are programming as concept of layers. I.e.: 
  * Will the function be called from the the Business Layer, Data Access Layer or in The Web Service layer.
  * In which of those layers are you implementing the function?
