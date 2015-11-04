@@ -4,7 +4,7 @@
 ###### [Orthogonal](http://twitter.github.io/effectivescala/#Object oriented programming-Traits)
 ###### [Sentinels and Unifying types.](http://stackoverflow.com/questions/24216788/whats-the-purpose-of-an-empty-trait-in-scala)
 
-##### Throwing exceptions
+##### Know when to Hold'm and when to Fold'm
 Throwing exceptions should be avoided when possible. But it is really hard to know when to hold' m and when to throw'm. 
 Consider
 * The architecture where you are programming as concept of layers. I.e.: 
