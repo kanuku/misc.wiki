@@ -93,7 +93,7 @@ $ boot2docker ssh 'sudo /etc/init.d/docker restart'
 ssh -i cd-jenkinses.pem ubuntu@10.144.115.117
 
 
-#### Remove older containers
+#### How to remove all old containers
 ```sh
 # Containers older than one week shall be removed
 docker ps -a | grep 'Exited' | grep 'weeks ago' | awk '{print $1}' | xargs --no-run-if-empty docker rm
