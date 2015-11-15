@@ -5,6 +5,8 @@
 
 # Rest in practice
 
+
+
 ### Chapter 4
 #### POST or PUT?
 * Use POST to create a resource identified by a service-generated URI.
