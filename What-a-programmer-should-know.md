@@ -1,4 +1,5 @@
-
+###### Logging
+* Always log before throwing an exception, don't depend on the client for that. It is better to have double lines of code than none.
 
 ###### [First class functions]()
 ###### [Orthogonal](http://twitter.github.io/effectivescala/#Object oriented programming-Traits)
