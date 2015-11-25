@@ -1,3 +1,9 @@
+##### Sending a task to background
+```sh
+nohup task.sh &
+# Runs in background, output goes to nohup.out in current directory. Continues to run when you log out.
+```
+
 ##### Groups
 ```sh
 
