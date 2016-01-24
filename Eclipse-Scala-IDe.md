@@ -11,7 +11,9 @@ target/scala-2.11/routes/main
 ##### Favorites
 
 ```sh
+akka.pattern.pipe
 javax.inject.Inject
+javax.inject.Singleton
 org.scalatest.conccurrent.Futures (Type)
 org.mockito.Matchers._
 org.mockito.Mockito._
