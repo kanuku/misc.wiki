@@ -18,3 +18,12 @@ org.scalatest.conccurrent.Futures (Type)
 org.mockito.Matchers._
 org.mockito.Mockito._
 ```
+
+
+
+### Plugins to install
+* Findbugs
+* Scalastyle
+* EclEmma
+* PMD
+* Eclipse Checkstyle Plugin
