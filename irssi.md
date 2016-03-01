@@ -23,6 +23,10 @@ Alt + Left or Alt + Right
 /msg NickServ REGISTER password youremail@example.com
 ```
 
+##### Change nickname
+```sh
+irssi -n test123
+````
 
 ##### Login
 ```sg
