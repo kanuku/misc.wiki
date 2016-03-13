@@ -1,3 +1,7 @@
+##### Sbt eclipse pluging
+Want to know more about the possibilities?
+See [here](https://github.com/typesafehub/sbteclipse/wiki/Using-sbteclipse)
+
 ##### Problem with running tests?
 Add this two folder to the build path of your project
 
