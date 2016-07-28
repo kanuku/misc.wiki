@@ -1,11 +1,20 @@
 [Git](http://www.sbf5.com/~cduan/technical/git/git-1.shtml)
 
 
-### Merge develop branch into feature branch
+##### Merge develop -> feature 
 
 ```sh
-git checkout feature/kanuku/issue-22
-
 git merge develop
+```
+
+##### Delete branch
+
+```sh
+# delete local branch
+git branch -d feature/kanuku/hystrix-integration
+
+# remove it from remote after deletion
+git push origin :feature/kanuku/hystrix-integration
+
 ```
 
