@@ -1,9 +1,10 @@
 ### Advantages
- * Helps providing low latency and fault tolerance by:  
+###### Helps achieve low latency and fault tolerance by:  
   * Stopping cascading failures.   
   * Providing fallbacks and graceful degradation.    
   * Failing fast and recovering rapid.  
- * Realtime Operations
+
+###### Realtime Operations
   * Realtime monitoring and configuration changes.
   * Service and property changes take effect immediately as they spread across a fleet. 
   * Alerting mechanism
