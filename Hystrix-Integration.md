@@ -1,4 +1,4 @@
-### Advantages
+### Hystrix advantages
  * Helps providing low latency and fault tolerance by:  
   * Stopping cascading failures.   
   * Providing fallbacks and graceful degradation.    
