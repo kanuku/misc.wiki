@@ -1,3 +1,11 @@
+### Advantages
+ * Helps providing low latency and fault tolerance by:  
+  * Stopping cascading failures.   
+  * Providing fallbacks and graceful degradation.    
+  * Failing fast and recovering rapid.   
+
+Thread and semaphore isolation with circuit breakers.
+
 
 ### Commands
 
