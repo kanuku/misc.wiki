@@ -4,3 +4,4 @@
   * Job DSL Plugin - For the nice pipelines and views.
   * GitHub Pull Request Coverage Status - This is for Coverage status Badge.
   * [Git Plugin](https://wiki.jenkins-ci.org/display/JENKINS/GitHub+Plugin) - For activating webhooks to get notified by changes on the scm-server.
+  * Plain Credentials Plugin - For communicating builds back to Github.
