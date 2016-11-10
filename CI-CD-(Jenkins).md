@@ -9,4 +9,5 @@
   * Copy Artifact Plugin, [here](https://wiki.jenkins-ci.org/display/JENKINS/Copy+Artifact+Plugin).
   * [Env Inject](https://wiki.jenkins-ci.org/display/JENKINS/EnvInject+Plugin) plugin.
   * [Config File Provider](https://wiki.jenkins-ci.org/display/JENKINS/Config+File+Provider+Plugin) plugin.
+  * [Authorize Project](https://wiki.jenkins-ci.org/display/JENKINS/Authorize+Project+plugin) plugin.
 
