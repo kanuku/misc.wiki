@@ -12,4 +12,5 @@
    * Environment Script Plugin
   * [Config File Provider](https://wiki.jenkins-ci.org/display/JENKINS/Config+File+Provider+Plugin) plugin.
   * [Authorize Project](https://wiki.jenkins-ci.org/display/JENKINS/Authorize+Project+plugin) plugin.
+  * Clone Workspace Plugin [clone-workspace-scm]
 
