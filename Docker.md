@@ -2,7 +2,8 @@
 [15 docker tips](http://www.centurylinklabs.com/15-quick-docker-tips/)
 
 
-
+##### Linking containers
+[Read more here](https://liquidat.wordpress.com/2014/06/12/howto-test-docker-linking-with-netcat/)
 
 ```sh
 ##### See how much space your docker container is using
