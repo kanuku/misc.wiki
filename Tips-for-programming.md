@@ -2,18 +2,18 @@
 ###### [Orthogonal](http://twitter.github.io/effectivescala/#Object oriented programming-Traits)
 ###### [Sentinels and Unifying types.](http://stackoverflow.com/questions/24216788/whats-the-purpose-of-an-empty-trait-in-scala)
 
-#### Know when to Hold'm and when to Fold'm
-Throwing exceptions should be avoided when possible. Consider the next aspects to help you decide when to to *hold'm* and when to *throw'm*. 
+#### Know when to Log'm and when to Fold'm
+Throwing exceptions should be avoided when possible. Consider the next aspects for each Exception to help you decide when to to **Log'm** and when to **throw'm**. 
 Consider
-* What is the impact for the user if you do not throw the exception? And if you do throw?
-* What is the program for? For a Library, Server side, frontend?
-* The architecture where you are programming as concept of layers. I.e.: 
- * Will the function be called from the the Business Layer, Data Access Layer or in The Web Service layer.
- * In which of those layers are you implementing the function?
- * How critical is it for your application if the function fails? 
-  * The application will not be able to work at 100%.
-  * The application will not be able to do some important updates.
-  * The functionality is not critical at all. We are just posting some events to an event bus(??).
+
+* Most important is to decide what does this exception mean for your lib/application?
+  * Does it mean that the exception mean that the application will not be able to work normal (100%)? 
+    * Yes = Throw'm, example here would be connection to a database.
+  * Is this error applicable only for one single action? 
+    * Yes = Log'm, example would be an exception caused by user input.
+  * Should the user/caller know that there was an error?
+    * Yes = If there is no proper way of informing the user, then just throw'm.
+
 
 
 
