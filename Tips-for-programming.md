@@ -5,6 +5,7 @@
 #### Know when to Hold'm and when to Fold'm
 Throwing exceptions should be avoided when possible. Consider the next aspects to help you decide when to to *hold'm* and when to *throw'm*. 
 Consider
+* What is the impact for the user if you do not throw the exception? And if you do throw?
 * What is the program for? For a Library, Server side, frontend?
 * The architecture where you are programming as concept of layers. I.e.: 
  * Will the function be called from the the Business Layer, Data Access Layer or in The Web Service layer.
