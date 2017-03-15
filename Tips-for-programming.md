@@ -23,3 +23,11 @@ When you doubt wether or not you should throw an exception, take the next steps 
    * 2 - Throw an exception
 * Is the function where am in not returning a result
 * A function that returns a result, should never allow
+
+
+
+
+
+#### In order to make your code ready, you must:
+
+* 
