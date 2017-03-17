@@ -126,6 +126,6 @@ du -h / --max-depth=1 2> >(grep -v 'Permission denied\|No such file or directory
 #### Deleting application logs
 
 ```sh
-sudo rm -fr /var/log/application.log.*
+sudo rm -f /var/log/application.log.*
 
 ```
