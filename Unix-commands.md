@@ -114,3 +114,11 @@ du -sh directory_name
 ##### GPG Encryption
 
 [how to manage it?](https://fedoraproject.org/wiki/Creating_GPG_Keys)
+
+
+
+#### Size of directory/files
+
+```sh
+du -h / --max-depth=1 2> >(grep -v 'Permission denied') | sort -hr
+```
