@@ -120,5 +120,5 @@ du -sh directory_name
 #### Size of directory/files
 
 ```sh
-du -h / --max-depth=1 2> >(grep -v 'Permission denied') | sort -hr
+du -h / --max-depth=1 2> >(grep -v 'Permission denied\|No such file or directory') | sort -hr
 ```
