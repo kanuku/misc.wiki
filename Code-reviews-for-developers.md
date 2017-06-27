@@ -2,10 +2,16 @@
 
 ##### What are the descriptions and requirements
 
-##### Take care of the code
- * Are parameters final, do you see unnecessary mutable operations
- * Are relations mapped correctly? Would you do it the same way? Why not?
+##### Passing of parameters
+ * Is the code assuming the parameters are always non null, if so, it needs to check for null arguments.
  * Do the names of parameters make sense?
+
+##### Database Relations
+ * Are relations mapped correctly? 
+ * One to many relations?
+ * Many to one relations?
+ * How would you map it?
+
 
 #####
 
