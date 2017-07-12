@@ -2,6 +2,10 @@
 
 ##### What are the descriptions and requirements
 
+##### CODE
+ * Check for commented out code (Ask to remove)
+
+
 ##### Passing of parameters
  * Is the code assuming the parameters are always non null, if so, it needs to check for null arguments.
  * Do the names of parameters make sense?
