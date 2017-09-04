@@ -4,4 +4,6 @@
 
 
 
-The main design challenge in Cryptocurrency is the double-spending problem.
+The main design challenges to be solved in Cryptocurrency are:
+* The double-spending attack.
+* Operation without any central trusted party.
