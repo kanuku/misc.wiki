@@ -4,5 +4,4 @@
 
 
 
-Problems Cryptocurrencies have to solve
-* Double spending attack
+The main design challenge in Cryptocurrency is the double-spending attack.
