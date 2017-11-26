@@ -1,4 +1,4 @@
-How to build a react app?
+### Building a react app from scratch
 1. Break the app into components
 2. Build a static version of the app
 3. Determine what should be stateful
