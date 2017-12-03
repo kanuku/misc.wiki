@@ -6,3 +6,13 @@
 5. Hard-code initial states
 6. Add inverse data flow
 7. Add server communication
+
+
+#### Start new project
+```
+
+
+# add semanti-ui
+npm install semantic-ui --save
+
+```
