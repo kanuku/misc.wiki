@@ -27,7 +27,9 @@
 
 ---
 #### Add semantic ui
-See [demo](http://semantic-ui-forest.com/themes/), and how to [costomize](http://learnsemantic.com/developing/customizing.html#introduction)  
+ * See [demo](http://semantic-ui-forest.com/themes/)
+ * How to [customize](http://learnsemantic.com/developing/customizing.html#introduction)  
+ * Known [issue](https://github.com/Semantic-Org/Semantic-UI/issues/2971)
 ```sh
 # 1. in the root of your project
 npm install semantic-ui
