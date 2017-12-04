@@ -24,3 +24,20 @@
 #    Removes this tool and copies build dependencies, configuration files
 #    and scripts into the app directory. If you do this, you can’t go back!
 ```
+
+
+#### Add semantic ui
+
+```sh
+# 1. in the root of your project
+npm install semantic-ui
+
+# 2. choose instal location: `public/semantic-ui`
+
+# 3. Select your theme and configure other variables here: `semantic-ui/src/site/globals/site.variables`
+
+# 4. After completion navigate to public/semantic-ui and run "gulp build" to build
+cd public/semantic-ui
+gulp build
+
+```
