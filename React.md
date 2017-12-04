@@ -7,7 +7,7 @@
 6. Add inverse data flow
 7. Add server communication
 
-
+---
 #### Start new project
 ```
 
@@ -25,7 +25,7 @@
 #    and scripts into the app directory. If you do this, you can’t go back!
 ```
 
-
+---
 #### Add semantic ui
 See [demo](http://semantic-ui-forest.com/themes/)  
 ```sh
