@@ -108,4 +108,15 @@ gulp build
 #### Tag label
 
 ```html
+    
+      <!-- tag label -->
+      <div class="ui tag label">
+        JavaScript
+      </div>
+      <div class="ui tag label">
+        Semantic UI
+      </div>
+      <div class="ui tag label">
+        CSS
+      </div>
 ```
