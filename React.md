@@ -26,6 +26,8 @@
 ```
 
 ---
+## Semantic ui
+
 #### Add semantic ui
  * See [demo](http://semantic-ui-forest.com/themes/)
  * How to [customize](http://learnsemantic.com/developing/customizing.html#introduction)  
@@ -41,5 +43,35 @@ npm install semantic-ui
 # 4. After completion navigate to public/semantic-ui and run "gulp build" to build
 cd public/semantic-ui
 gulp build
+
+```
+
+
+#### Labels
+```html
+    <div class="ui action input">
+      <input type="email" placeholder="taylor@gmail.com">
+      <div class="ui primary button">Subscribe</div>
+    </div>
+    <div class="ui action input">
+      <input type="text" placeholder="taylonr" >
+      <button class="ui red right labeled icon button">
+        <i class="trash icon"></i>
+        Delete user
+      </button>
+    </div>
+
+    <div class="ui corner labeled input">
+      <input type="text" placeholder="Name..." />
+      <div class="ui corner label">
+        <i class="red asterisk icon"></i>
+      </div>
+    </div>
+
+    <div class="ui right labeled input">
+      <div class="ui label">$</div>
+      <input type="text" placeholder="Amount">
+      <div class="ui basic label">.00</div>
+    </div>
 
 ```
