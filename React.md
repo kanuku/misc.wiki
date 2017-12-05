@@ -75,3 +75,37 @@ gulp build
     </div>
 
 ```
+
+
+#### Image Labels
+```html
+<!-- image label -->
+    <div class="ui image label">
+      <img src="http://placeimg.com/200/100/animals"> Nature
+    </div>
+    <!-- image pointing -->
+    <div class="ui pointing label">
+      Default pointing
+    </div>
+    <div class="ui left pointing label">
+      Left pointing
+    </div>
+    <div class="ui right pointing label">
+      Right pointing
+    </div>
+    <div class="ui bottom pointing label">
+      Bottom pointing
+    </div>
+    <!-- image corner label -->
+    <div class="ui image">
+      <div class="ui corner label">
+        <i class="heart icon"></i>
+      </div>
+      <img src="http://placeimg.com/400/300/any">
+    </div>
+```
+
+#### Tag label
+
+```html
+```
