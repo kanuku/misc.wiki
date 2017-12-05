@@ -120,3 +120,21 @@ gulp build
         CSS
       </div>
 ```
+
+
+#### Ribbon label
+```html 
+      <!-- tag label -->
+      <div class="ui image">
+        <div class="ui ribbon label">
+          Animal
+        </div>
+         <img src="http://placeimg.com/400/300/animals">
+      </div>
+      <div class="ui image">
+        <div class="ui right ribbon label">
+          Animal
+        </div>
+         <img src="http://placeimg.com/400/300/nature">
+      </div>
+```
