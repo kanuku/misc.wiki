@@ -1,3 +1,5 @@
+[Handy Postgres scripts](https://github.com/pgexperts/pgx_scripts)
+
 
 ###### PSQL Commands
 ```sql
