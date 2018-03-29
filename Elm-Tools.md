@@ -1,3 +1,12 @@
+* [introduction to elm](https://guide.elm-lang.org/install.html)
+* [Style Elements](https://mdgriffith.gitbooks.io/style-elements/content/)
+* [Elm tutorial](https://www.elm-tutorial.org/en/02-elm-arch/01-introduction.html)
+* []()
+* []()
+* []()
+* []()
+
+
 ### Install elm tools
 ``` npm install -g elm-lang``` 
 #### Includes
