@@ -15,4 +15,4 @@
 
 
 [How to handle bulk Operation](http://www.l1ghtm4n.com/post/53259404576/patterns-for-rest-api-bulk-operations)  
-
+[Belgian Bank Rest API Resource](https://github.com/NationalBankBelgium/REST-API-Design-Guide/wiki/Bulk-operations-Resources-naming-convention)
