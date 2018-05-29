@@ -5,6 +5,7 @@
 ##### CODE
  * Check for commented out code (Ask to remove)
  * Are all parameters and variables final?
+ * Is the code being checked with a unit-test?
 
 
 ##### Passing of parameters
