@@ -4,11 +4,12 @@
 
 ##### CODE
  * Check for commented out code (Ask to remove)
+ * Are all parameters and variables final?
 
 
 ##### Passing of parameters
  * Is the code assuming the parameters are always non null, if so, it needs to check for null arguments.
- * Do the names of parameters make sense?
+ * Do the names of parameters make sense? Specially in classes where the logic is trivial or complex.
 
 ##### Database Relations
  * Are relations mapped correctly? 
