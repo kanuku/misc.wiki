@@ -7,3 +7,8 @@
  * Home brew
  * Iterm2
  * zsh
+
+
+##### IntelliJ Plugins
+* scala
+* maven plugin
