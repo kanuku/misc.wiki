@@ -3,7 +3,7 @@
 ```sh
 mkdir -p /backup && \
 cp -r ~/{.ssh,.dotfiles,.aws} /backup && \
-cp ~/{.warprc,.zsh_history,.zshrc} /backup 
+cp ~/{.warprc,.zsh_history,.zshrc.,.gitignore_global,.gitconfig,psql*} /backup 
 
 ```
 
