@@ -1,3 +1,11 @@
+```sh
+# Install command line tools
+brew install maven iterm2 zsh sbt
+
+# Install others
+brew cask install atom
+
+```
 ##### General purpose
  * 
  * Spectacle
@@ -9,6 +17,9 @@
  * zsh
 
 
-##### IntelliJ Plugins
-* scala
-* maven plugin
+##### For development
+* IntelliJ
+  * scala
+  * maven plugin
+* maven
+* sbt
