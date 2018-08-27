@@ -3,7 +3,7 @@
 brew install maven iterm2 zsh sbt
 
 # Install others
-brew cask install atom
+brew cask install atom spectacle
 
 ```
 ##### General purpose
