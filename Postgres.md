@@ -1,3 +1,46 @@
+## Using PostgRest
+
+
+```yaml
+version: '2'
+services:
+  dashboard:
+    container_name: dashboard
+    image: postgrest/postgrest
+    ports:
+      - "3000:3000"
+    links:
+      - db:db
+    environment:
+      PGRST_DB_URI: postgresql://USER:PASSWORD@db:5432/workflow_network
+      PGRST_DB_SCHEMA: repository
+      PGRST_DB_ANON_ROLE: workflow_network_data_writer
+    depends_on:
+        - db
+  db:
+    container_name: db
+    image: postgres:9.6
+    ports:
+      - "5434:5432"
+    environment:
+      - POSTGRES_USER=postgres
+      - POSTGRES_PASSWORD=postgres
+    volumes:
+      - ./src/main/resources/db/init:/docker-entrypoint-initdb.d
+  swagger:
+    container_name: swagger
+    image: swaggerapi/swagger-ui
+    ports:
+      - "9080:8080"
+    expose:
+      - "9080"
+    environment:
+      API_URL: http://localhost:3000/
+
+
+```
+
+
 [Handy Postgres scripts](https://github.com/pgexperts/pgx_scripts)
 
 - [ ] Consolidate usernames like in Activation service
