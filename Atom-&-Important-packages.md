@@ -2,13 +2,13 @@
 
 #### Step 1. Install the following packages for auto-complete and suggestions.
 ```
-apm install language-babel react.
+apm install language-babel.
 ```
 #### Step 2. Install the following packages for formatting
 ```
 apm install prettier-atom
 ```
-_after installation you can format a file by using Control + Option in Mac._
+_after installation you can format a file by using `Control + Option + f` in Mac._
 
 
 #### Step 1. Enable autocomplete by associating file with the jsx language
