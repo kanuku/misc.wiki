@@ -14,7 +14,7 @@ _after installation you can format a file by using Control + Option in Mac._
 #### Step 1. Enable autocomplete by associating file with the jsx language
 There are 2 ways to associate `*.js` files with the Babel plugin:
  1. When you open a js file, then double-click in the `bottom-right-tab` and switch from `Javascript` to `Babel ES6 Javascript` (`source.js.jx`) and the autocomplete should work. You can test by typing `<h` and the options should appear.
- 1. edit file `~/.atom/config.cson` and add `file-type` associations of `*.js` to the jsx language `source.js.jsx`.
+ 1. edit file `~/.atom/config.cson` and add `customFileTypes` association for language `source.js.jsx` with any 'js' extention.
 
 ```cson
 "*":
@@ -28,15 +28,18 @@ There are 2 ways to associate `*.js` files with the Babel plugin:
       break_chained_methods: true
       disabled: true
       e4x: false
+  "autocomplete-modules": {}
   core:
+    customFileTypes:
+      "source.js.jsx": [
+        "js"
+      ]
     disabledPackages: [
       "react"
     ]
     telemetryConsent: "limited"
   "exception-reporting":
     userId: "a4e8b3c4-d082-4a46-9682-03e2ba45974b"
-  "file-types":
-    "*.js": "source.js.jsx"
   "language-babel":
     autoIndentJSX: true
   "linter-ui-default":
