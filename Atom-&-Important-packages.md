@@ -1,4 +1,4 @@
 
 ```
-apm install atom-beautify autocomplete-modules color-picker language-babel
+apm install atom-beautify react atom-react-autocomplete color-picker language-babel
 ```
