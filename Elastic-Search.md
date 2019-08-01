@@ -1,4 +1,4 @@
-### Searching
+### Searching ALL
 
 ```
 GET /release_management_db/_search
