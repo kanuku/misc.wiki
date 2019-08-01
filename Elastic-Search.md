@@ -9,6 +9,7 @@ GET /release_management_db/_search
   }
 }
 ```
+---
 ### Search for Greather Than or Equal date(field)
 ```json
 GET /release_management/_search
