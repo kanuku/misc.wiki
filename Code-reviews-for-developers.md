@@ -4,7 +4,7 @@
 
 ##### Speficication
  * Is it clear what has to be done in code?
- * Do you have questions? Then ask in code review or in private. Dont ignore it.
+ * Do you have questions? Then ask in code review or in private. Don't ignore it.
 
 ##### CODE itself
  * Check for commented out code (Ask to remove)
@@ -16,11 +16,13 @@
    * Can you identify the call/task/job from the error message?
 
 
-##### Kafka/Event driven
- * Will the application commit a cursor in case of error? Is it intentionally? Ask the developer why.
+##### Kafka/Event
+ * Will the application commit a cursor in case of error? 
+   * How is the error being handled in the listener?
+   * Is it intentionally? Ask the developer why.
 
 ##### Passing of parameters
- * Is the code assuming the parameters are always non null, if so, it needs to check for null arguments.
+ * Is the code assuming the parameters are always non-null, if so, it needs to check for null arguments.
  * Do the names of parameters make sense? Specially in classes where the logic is trivial or complex.
 
 ##### Logging
