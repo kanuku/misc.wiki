@@ -11,7 +11,13 @@
  * Are all parameters and variables final?
  * Is the code being checked with a unit-test?
  * Is there sensitive data(GDPR) being logged? Ask to change..
+ * Is an exception is being thrown?
+   * Why is an exception being throw?
+   * Can you identify the call/task/job from the error message?
 
+
+##### Kafka/Event driven
+ * Will the application commit a cursor in case of error? Is it intentionally? Ask the developer why.
 
 ##### Passing of parameters
  * Is the code assuming the parameters are always non null, if so, it needs to check for null arguments.
