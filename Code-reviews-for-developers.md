@@ -10,6 +10,7 @@
  * Check for commented out code (Ask to remove)
  * Are all parameters and variables final?
  * Is the code being checked with a unit-test?
+ * Is there sensitive data(GDPR) being logged? Ask to change..
 
 
 ##### Passing of parameters
@@ -19,7 +20,7 @@
 ##### Logging
  * Is the application logging to files? This should not be the case with docker.
  * When you run the application logs on INFO, do you see unnecessary log lines?
- * Is the application logging sensitive data(GDPR)? Ask to change..
+ 
 
 ##### Database Relations
  * Are relations mapped correctly? 
