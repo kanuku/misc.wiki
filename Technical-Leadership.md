@@ -14,6 +14,14 @@
    * Check if tickets of open PR's are in the right state
 
 
+# Take time to understand small problems
+### Always ask yourself, what is the impact?
+* How many services does this problem affects?
+* How server is this problem?
+  * Will it affect other teams, customers, people, operations?
+
+### Based on the answer above you can prioritise
+* Understand that problems that affect others should be handled directly
 
 
 
