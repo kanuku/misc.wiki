@@ -2,6 +2,9 @@
 
 ##### What are the descriptions and requirements
 
+##### Branches
+ * Are we merging into the right branch?
+
 ##### Speficication
  * Is it clear what has to be done in code?
  * Do you have questions? Then ask in code review or in private. Don't ignore it.
