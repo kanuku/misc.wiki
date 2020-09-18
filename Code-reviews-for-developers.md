@@ -43,4 +43,11 @@
 
 
 
+#### Jacoco checks
+```
+docker run -p 9001:9001 -p 9000:9000 sonarqube:lts
+
+ mvn clean org.jacoco:jacoco-maven-plugin:prepare-agent install sonar:sonar
+```
+
 
