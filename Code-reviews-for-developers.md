@@ -5,6 +5,7 @@
 ##### Speficication
  * Is it clear what has to be done in code?
  * Do you have questions? Then ask in code review or in private. Don't ignore it.
+ * The devil is in the details, the dev might have missed something.
 
 ##### CODE itself
  * Check for commented out code (Ask to remove)
