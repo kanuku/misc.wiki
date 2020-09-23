@@ -99,3 +99,25 @@ ssh -i cd-jenkinses.pem ubuntu@10.144.115.117
 # Containers older than one week shall be removed
 docker ps -a | grep 'Exited' | grep 'weeks ago' | awk '{print $1}' | xargs --no-run-if-empty docker rm
 ```
+
+
+
+
+
+#### How to create image for java application
+```sh
+FROM openjdk:11-jre-slim
+
+VOLUME /tmp
+
+EXPOSE 8080
+
+ARG JAR_FILE=target/my-service.jar
+#OR  ARG JAR_FILE=target/my-service-*.jar
+
+ADD ${JAR_FILE} service.jar
+
+CMD java $JVM_OPTS -jar /service.jar
+Dockerfile (END)
+
+```
