@@ -10,8 +10,8 @@ let startDateTime = ago(2d);
 let endDateTime = now();
 let ContainerIdList = KubePodInventory
 | where TimeGenerated >= startDateTime and TimeGenerated < endDateTime
-| where ContainerName contains 'funnel-gateway'
-| where ClusterId =~ '/subscriptions/daf2cb91-0e04-4283-b9f7-7873ef93dd47/resourceGroups/LendicoDev1/providers/Microsoft.ContainerService/managedClusters/dev1'
+| where ContainerName contains 'f-gateway'
+| where ClusterId =~ '/subscriptions/uuid/resourceGroups/Dev1/providers/Microsoft.ContainerService/managedClusters/dev1'
 | distinct ContainerID;
 ContainerLog
 | where TimeGenerated >= startDateTime and TimeGenerated < endDateTime
@@ -30,7 +30,7 @@ Example 1
 assdf
 ```
 // — How to search for log in Dev1 environment
-// — let service_name="ing-transaction";
+// — let service_name="de-transaction";
 let untillDate = ago(1h);
 ContainerLog
 | where TimeGenerated > untillDate
@@ -67,8 +67,8 @@ log_line
 | where Message <> ""
 | join kind = inner (
     container_info
-    | where ServiceName <> "prospect-forwarder-job"
-    //| where ServiceName == "blacksea"
+    | where ServiceName <> "p-forwarder-job"
+    //| where ServiceName == "b"
 ) on ContainerID
 | project-away ContainerID
 | summarize count() by tostring(ServiceName),tostring(LoggerName)
@@ -130,7 +130,7 @@ log_line
 | where LogLevel <> 'INFO'
 | join kind = inner (
     container_info
-    | where ServiceName <> "prospect-forwarder-job"
+    | where ServiceName <> "p-forwarder-job"
     | where ServiceName <> ""
     //| where ServiceName == "blacksea"
 ) on ContainerID
