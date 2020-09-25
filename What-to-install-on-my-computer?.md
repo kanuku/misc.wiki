@@ -23,3 +23,47 @@ brew cask install atom spectacle
   * maven plugin
 * maven
 * sbt
+
+
+
+### Doing own aliases
+```
+
+alias kube=kubectl
+complete -F __start_kubectl kube
+
+
+
+# kubernetes dev
+kfront() {
+  kube --namespace=frontend $@
+}
+kg() {
+  kube --namespace=gateway $@
+}
+kb() {
+  kube --namespace=backend $@
+}
+kint() {
+  kube --namespace=internal $@
+}
+# kubernetes switch context
+switch() {
+  kube config use-context $@
+}
+
+kblf() {
+  kb logs --follow $@
+}
+
+kbgp() {
+  kb get pods $@
+}
+
+
+kbl() {
+  kb logs $@
+}
+
+
+```
