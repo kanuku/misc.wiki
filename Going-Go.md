@@ -32,5 +32,43 @@ func main() {
 	fmt.Println(r, im)
 }
 
+```
+
+
+### Lesson 3 - Point references
+```golang
+// You can edit this code!
+// Click here and start typing.
+package main
+
+import "fmt"
+
+func main() {
+
+	// -- pointer operator
+	var firstName *string = new(string)
+
+	// -- deferentiator operator
+	*firstName = "Fernando"
+
+	fmt.Println(*firstName)
+	fmt.Println(*firstName)
+
+	// -- address operator
+	lastName := "Benjamin"
+	fmt.Println(lastName)
+
+	// -- create a point to the address of the variable
+	ptr := &lastName
+	fmt.Println(ptr, *ptr)
+
+	// -- we are changing by value
+	lastName = "Tricia"
+	fmt.Println(ptr, *ptr)
+
+}
+
+
+
 
 ```
