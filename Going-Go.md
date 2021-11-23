@@ -35,7 +35,7 @@ func main() {
 ```
 
 
-### Lesson 3 - Point references
+### Lesson 2 - Point references
 ```golang
 // You can edit this code!
 // Click here and start typing.
