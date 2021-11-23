@@ -1,6 +1,6 @@
 
 Lesson 1 - Primitive types
-```
+```golang
 // You can edit this code!
 // Click here and start typing.
 package main
