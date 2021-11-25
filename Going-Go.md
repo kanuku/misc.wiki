@@ -199,5 +199,39 @@ func main() {
 	delete(m, "foo")
 	fmt.Println(m)
 }
+```
 
+### Lesson 7 - Structs (Classes)
+```go
+// You can edit this code!
+// Click here and start typing.
+package main
+
+import "fmt"
+
+type user struct {
+	ID        int
+	FirstName string
+	LastName  string
+}
+
+func main() {
+
+	var u user
+	fmt.Println(u)
+
+	u.ID = 23
+	u.FirstName = "Fernando"
+	u.LastName = "Benjamin"
+	fmt.Println(u)
+
+	// -- Create using the constructor
+	u2 := user{
+		ID:        45,
+		FirstName: "Ralphie",
+		LastName:  "Benjamin",
+	}
+	fmt.Println(u2)
+
+}
 ```
