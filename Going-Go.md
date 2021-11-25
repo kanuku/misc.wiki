@@ -131,22 +131,22 @@ func main() {
 
 ### Lesson 4 - Arrays
 ```
-// You can edit this code!
-// Click here and start typing.
 package main
 
 import "fmt"
 
 func main() {
+
 	var arr [3]int
 	arr[0] = 1
 	arr[1] = 2
 	arr[2] = 3
 	fmt.Println(arr)
-
 	fmt.Println(arr[2])
-}
 
+	arr2 := [8]int{1, 2, 3, 4, 5, 6, 7, 8}
+	fmt.Println(arr2)
+}
 ```
 
 
