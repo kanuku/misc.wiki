@@ -89,6 +89,41 @@ func main() {
 
 }
 
+// Constant blocks
+
+
+
+// You can edit this code!
+// Click here and start typing.
+package main
+
+import (
+	"fmt"
+)
+
+const pi = 3.1415
+
+const (
+	first  = iota + 6
+	second = 2
+	third  = 2 << iota
+	fourth = 4
+	fifth
+)
+const (
+	sixth = iota
+	seventh
+)
+
+func main() {
+	fmt.Println(pi)
+
+	fmt.Println(first, second, third, fourth, fifth, sixth, seventh)
+
+}
+
+
+
 ```
 
 
