@@ -130,7 +130,7 @@ func main() {
 # Collection
 
 ### Lesson 4 - Arrays
-```
+```go
 package main
 
 import "fmt"
