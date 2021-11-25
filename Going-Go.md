@@ -150,3 +150,46 @@ func main() {
 ```
 
 
+### Lesson 5 - Slices
+```go
+// You can edit this code!
+// Click here and start typing.
+package main
+
+import "fmt"
+
+func main() {
+
+	arr := [3]int{1, 2, 3}
+
+	// -- Slice is a value type (pointer)
+	slice := arr[:]
+
+	arr[1] = 2
+	slice[2] = 27
+	fmt.Println(arr, slice)
+
+	fmt.Println("####")
+	fmt.Println("####")
+	fmt.Println("####")
+
+	slice2 := []int{1, 2, 3}
+	fmt.Println(slice2)
+
+	slice2 = append(slice2, 4)
+	fmt.Println(slice2)
+
+	fmt.Println("####")
+	fmt.Println("####")
+	fmt.Println("####")
+	s2 := slice[1:]
+	s3 := slice[:2]
+	s4 := slice[1:2]
+	fmt.Println(slice, s2, s3, s4)
+	slice[2] = 99
+	fmt.Println(slice, s2, s3, s4)
+}
+
+```
+
+
