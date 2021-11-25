@@ -235,3 +235,57 @@ func main() {
 
 }
 ```
+
+
+### Lesson 8 - Functions
+```go
+// You can edit this code!
+// Click here and start typing.
+package main
+
+import (
+	"errors"
+	"fmt"
+)
+
+func main() {
+	fmt.Println("Hello, 世界")
+
+	port := 8080
+
+	isStarted := startWebServer(port)
+	fmt.Println(isStarted)
+
+	err := startWebServer2(port)
+	fmt.Println(err)
+
+	p, err := startWebServer3(port)
+	fmt.Println(p, err)
+
+}
+
+func startWebServer(port int) bool {
+	fmt.Println("Start server...")
+	// -- do something
+	fmt.Println("Server started on port", port)
+
+	return true
+}
+
+func startWebServer2(port int) error {
+	fmt.Println("Start server...")
+	// -- do something
+	fmt.Println("Server started on port", port)
+
+	return errors.New("Something went wrong")
+}
+
+func startWebServer3(port int) (int, error) {
+	fmt.Println("Start server...")
+	// -- do something
+	fmt.Println("Server started on port", port)
+
+	return port, nil
+}
+
+```
