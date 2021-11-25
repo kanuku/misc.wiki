@@ -4,8 +4,6 @@
 
 ### Lesson 1 - Primitive types
 ```golang
-// You can edit this code!
-// Click here and start typing.
 package main
 
 import "fmt"
@@ -37,8 +35,6 @@ func main() {
 
 ### Lesson 2 - Point references
 ```golang
-// You can edit this code!
-// Click here and start typing.
 package main
 
 import "fmt"
@@ -71,8 +67,6 @@ func main() {
 
 ### Lesson 3 - Constants
 ```go
-// You can edit this code!
-// Click here and start typing.
 package main
 
 import "fmt"
@@ -89,12 +83,9 @@ func main() {
 
 }
 
+//////////////////////
 // Constant blocks
-
-
-
-// You can edit this code!
-// Click here and start typing.
+//////////////////////
 package main
 
 import (
@@ -152,8 +143,6 @@ func main() {
 
 ### Lesson 5 - Slices
 ```go
-// You can edit this code!
-// Click here and start typing.
 package main
 
 import "fmt"
@@ -192,4 +181,23 @@ func main() {
 
 ```
 
+### Lesson 6 - Maps
+```go
+package main
 
+import "fmt"
+
+func main() {
+	m := map[string]int{"foo": 42}
+
+	fmt.Println(m)
+	fmt.Println(m["foo"])
+
+	m["foo"] = 27
+	fmt.Println(m)
+
+	delete(m, "foo")
+	fmt.Println(m)
+}
+
+```
