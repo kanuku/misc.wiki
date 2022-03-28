@@ -1,3 +1,10 @@
+# Go Commands
+```
+# install module
+go get github.com/username/modulename
+``
+
+
 
 # Variables
 
