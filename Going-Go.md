@@ -1,4 +1,9 @@
-# Go Commands
+### Tools
+
+* Golang lint [Install here](https://golangci-lint.run/usage/install/#local-installation)
+
+
+## Go Commands
 ```
 # install module
 go get github.com/username/modulename
@@ -6,7 +11,7 @@ go get github.com/username/modulename
 
 
 
-# Variables
+## Variables
 
 
 ### Lesson 1 - Primitive types
