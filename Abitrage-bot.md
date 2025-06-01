@@ -153,7 +153,17 @@ npx hardhat test
 This project is licensed under the GPL-3.0 License - see the [LICENSE](LICENSE) file for details.
 
 ## Acknowledgments
+// ... existing code ...
 
-- [OpenZeppelin](https://openzeppelin.com/) for the ERC20 interface
-- [Uniswap](https://uniswap.org/) for the router interface
-- [PancakeSwap](https://pancakeswap.finance/) for the router interface
+## Technical Details
+
+### Official Specifications & Interfaces
+- [ERC20 Token Standard (EIP-20)](https://eips.ethereum.org/EIPS/eip-20)
+- [OpenZeppelin IERC20 Interface](https://github.com/OpenZeppelin/openzeppelin-contracts/blob/v5.0.0/contracts/token/ERC20/IERC20.sol)
+- [Uniswap V2 Router Interface](https://docs.uniswap.org/contracts/v2/reference/smart-contracts/router-02)
+- [PancakeSwap V2 Router Interface](https://docs.pancakeswap.finance/code/smart-contracts/pancakeswap-exchange/v2/router-v2)
+- [Uniswap V2 Factory Interface](https://docs.uniswap.org/contracts/v2/reference/smart-contracts/factory)
+- [PancakeSwap V2 Factory Interface](https://docs.pancakeswap.finance/code/smart-contracts/pancakeswap-exchange/v2/factory-v2)
+
+### Contract Addresses
+- Uniswap V2 Router: `0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D`
