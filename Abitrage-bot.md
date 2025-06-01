@@ -1,18 +1,21 @@
 ```mermaid
-flowchart TD
-    Bot[Bot EOA]
-    Contract[Arbitrage Contract]
-    TokenA[Token A WETH]
-    TokenB[Token B DAI]
-    DEX1[Uniswap V2 Router]
-    DEX2[PancakeSwap V2 Router]
+sequenceDiagram
+    participant Bot as Bot (EOA)
+    participant Arbitrage as Arbitrage Contract
+    participant DEX1 as Uniswap V2 Router
+    participant DEX2 as PancakeSwap V2 Router
 
-    Bot -->|1. Approve| Contract
-    Bot -->|2. Transfer| Contract
-    Contract -->|3. Approve| DEX1
-    Contract -->|4. Swap A->B| DEX1
-    DEX1 -->|5. Send B| Contract
-    Contract -->|6. Approve| DEX2
-    Contract -->|7. Swap B->A| DEX2
-    DEX2 -->|8. Send A + Profit| Bot
+    Bot->>Arbitrage: transfer TokenA (e.g., WETH)
+    Bot->>Arbitrage: approve TokenA for spending
+
+    Arbitrage->>DEX1: approve TokenA
+    Arbitrage->>DEX1: swap TokenA → TokenB
+    DEX1-->>Arbitrage: send TokenB
+
+    Arbitrage->>DEX2: approve TokenB
+    Arbitrage->>DEX2: swap TokenB → TokenA
+    DEX2-->>Arbitrage: send TokenA (with profit)
+
+    Arbitrage-->>Bot: transfer TokenA (result)
+
 ```
