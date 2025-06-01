@@ -1,37 +1,33 @@
 ```mermaid
 flowchart TD
-    %% Main entities
-    Bot[Bot (EOA)]
+    Bot[Bot EOA]
     Contract[Arbitrage Contract]
-    TokenA[Token A\n(e.g., WETH)]
-    TokenB[Token B\n(e.g., DAI)]
-    DEX1[Uniswap V2\nRouter]
-    DEX2[PancakeSwap V2\nRouter]
+    TokenA[Token A WETH]
+    TokenB[Token B DAI]
+    DEX1[Uniswap V2 Router]
+    DEX2[PancakeSwap V2 Router]
 
     %% Initial setup
-    Bot -->|1. Approve Token A| Contract
-    Bot -->|2. Transfer Token A| Contract
+    Bot -->|1. Approve| Contract
+    Bot -->|2. Transfer| Contract
 
-    %% First swap (DEX1)
-    Contract -->|3. Approve Token A| DEX1
-    Contract -->|4. Swap Token A → Token B| DEX1
-    DEX1 -->|5. Send Token B| Contract
+    %% First swap
+    Contract -->|3. Approve| DEX1
+    Contract -->|4. Swap A->B| DEX1
+    DEX1 -->|5. Send B| Contract
 
-    %% Second swap (DEX2)
-    Contract -->|6. Approve Token B| DEX2
-    Contract -->|7. Swap Token B → Token A| DEX2
-    DEX2 -->|8. Send Token A\n(with profit/loss)| Bot
+    %% Second swap
+    Contract -->|6. Approve| DEX2
+    Contract -->|7. Swap B->A| DEX2
+    DEX2 -->|8. Send A + Profit| Bot
 
     %% Styling
-    classDef default fill:#f9f9f9,stroke:#333,stroke-width:2px;
-    classDef contract fill:#e1f5fe,stroke:#0288d1,stroke-width:2px;
-    classDef token fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px;
-    classDef dex fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px;
+    classDef default fill:#f9f9f9,stroke:#333,stroke-width:1px
+    classDef contract fill:#e1f5fe,stroke:#0288d1,stroke-width:1px
+    classDef token fill:#f3e5f5,stroke:#7b1fa2,stroke-width:1px
+    classDef dex fill:#e8f5e9,stroke:#2e7d32,stroke-width:1px
 
-    class Contract contract;
-    class TokenA,TokenB token;
-    class DEX1,DEX2 dex;
-
-    %% Add clickable link to contract
-    click Contract "https://etherscan.io/address/YOUR_CONTRACT_ADDRESS" "View Contract on Etherscan"
+    class Contract contract
+    class TokenA,TokenB token
+    class DEX1,DEX2 dex
 ```
