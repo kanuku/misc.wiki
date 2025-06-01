@@ -1,205 +1,159 @@
-Let me provide a clean, copyable version of the documentation:
 
-# Arbitrage Smart Contract Documentation
+# Multi-DEX Arbitrage Bot
 
-## Overview
-The Arbitrage Smart Contract is a DeFi protocol that automatically executes arbitrage trades between Uniswap V2 and PancakeSwap V2. It profits from price differences between these DEXes through automated trading.
+A smart contract-based arbitrage bot that executes trades across different decentralized exchanges (DEXes) to capture price differences. The bot is designed to be gas-efficient and secure, with a focus on automated arbitrage detection and execution.
 
-## Technical Architecture
+## Architecture
 
-### Smart Contract Components
+The system consists of two main components:
+1. **Smart Contract**: Handles the execution of arbitrage trades
+2. **Bot (EOA)**: Monitors prices and triggers the contract when opportunities arise
 
-#### Core Contract
-The main contract manages arbitrage execution between two DEXes:
-
-    contract ArbitrageSmartContarct {
-        address public owner;
-        IUniswapV2Router public dex1;  // Uniswap V2 Router
-        IUniswapV2Router public dex2;  // PancakeSwap V2 Router
-        address public WETH;           // Wrapped Ether address
-    }
-
-#### Key Interfaces
-1. IUniswapV2Router
-   - Enables DEX router interaction
-   - Implements swapExactTokensForTokens for token swaps
-
-2. IERC20
-   - Standard ERC20 token interface
-   - Handles token transfers and approvals
-   - Manages token balances
-
-### Trading Mechanism
-
-#### Arbitrage Process
-1. Initial Setup
-   - Contract receives tokens from owner (bot)
-   - Tokens are approved for DEX interaction
-
-2. Trading Flow
-   Bot → Contract → DEX1 → Contract → DEX2 → Bot
-   - Direction can be reversed (DEX2 → DEX1)
-   - Supports any ERC20 token pair
-
-3. Profit Generation
-   - Exploits price differences between DEXes
-   - Returns tokens to owner with profit
-   - Example:
-     Initial: 1 WETH
-     DEX1: 1 WETH → 2000 DAI
-     DEX2: 2000 DAI → 1.05 WETH
-     Profit: 0.05 WETH
-
-### Security Features
-
-#### Access Control
-- onlyOwner modifier restricts critical functions
-- Only authorized bot can execute trades
-- Secure token withdrawal mechanism
-
-#### Token Management
-- Required approvals for each trade
-- Emergency withdrawal function
-- Balance verification before operations
-
-## Implementation Details
-
-### Key Functions
-
-#### Arbitrage Execution
-    function executeArbitrageTransaction(
-        address token0,    // Starting token
-        address token1,    // Intermediate token
-        uint256 amountIn,  // Trade amount
-        bool directionDex1ToDex2  // Trade direction
-    )
-
-This function:
-- Executes complete arbitrage cycle
-- Handles token approvals
-- Manages DEX interactions
-- Returns tokens to owner
-
-#### Token Withdrawal
-    function withdrawToken(address token)
-
-This function:
-- Enables emergency token recovery
-- Restricted to owner only
-- Includes balance verification
-- Implements secure transfer
-
-### Technical Specifications
-
-#### Network Compatibility
-- Ethereum Mainnet
-- Test Networks (Sepolia)
-- Supports any EVM-compatible chain
-
-#### Token Standards
-- ERC20 compliant
-- Supports WETH and other wrapped tokens
-- Compatible with major DEX tokens
-
-## Usage
-
-### Prerequisites
-1. Ethereum wallet with sufficient funds
-2. Access to DEX liquidity pools
-3. Off-chain arbitrage detection system
-
-### Setup Process
-1. Deploy contract with DEX router addresses
-2. Approve token spending
-3. Configure bot for trade execution
-4. Monitor arbitrage opportunities
-
-### Best Practices
-1. Regular balance checks
-2. Gas optimization
-3. Slippage protection
-4. Emergency withdrawal testing
-
-## Development
-
-### Testing
-- Comprehensive test suite
-- Mock DEX and token contracts
-- Coverage for all critical functions
-- Security vulnerability checks
-
-### Deployment Example
-    const Arbitrage = await ethers.getContractFactory("ArbitrageSmartContarct");
-    const arbitrage = await Arbitrage.deploy(
-        uniswapRouter,
-        pancakeSwapRouter,
-        wethAddress
-    );
-
-## Security Considerations
-
-### Risk Mitigation
-1. Owner access control
-2. Token approval limits
-3. Emergency withdrawal
-4. Transaction verification
-
-### Known Limitations
-1. No on-chain arbitrage detection
-2. Requires off-chain price monitoring
-3. Gas cost considerations
-4. DEX liquidity dependency
-
-## Future Improvements
-
-### Planned Features
-1. Multi-DEX support
-2. Automated arbitrage detection
-3. Gas optimization
-4. Advanced slippage protection
-
-### Potential Enhancements
-1. Flash loan integration
-2. Cross-chain arbitrage
-3. Automated profit distribution
-4. Advanced trading strategies
-
-## License
-GPL-3.0
-
-## Contributing
-1. Fork the repository
-2. Create feature branch
-3. Submit pull request
-4. Follow coding standards
-
----
-
-Note: This documentation is for educational purposes. Always conduct thorough testing and security audits before deploying to mainnet.
-
-Is this format more copyable for you? I've removed the complex markdown formatting and made it more straightforward. You can now easily copy and paste this into any documentation system.
-
-
-
+### Contract Flow
 
 ```mermaid
 sequenceDiagram
     participant Bot as Bot (EOA)
-    participant Arbitrage as Arbitrage Contract
-    participant DEX1 as Uniswap V2 Router
-    participant DEX2 as PancakeSwap V2 Router
+    participant Contract as Arbitrage Contract
+    participant TokenA as Token A (e.g., WETH)
+    participant TokenB as Token B (e.g., DAI)
+    participant DEX1 as Uniswap V2
+    participant DEX2 as PancakeSwap V2
 
-    Bot->>Arbitrage: transfer TokenA (e.g., WETH)
-    Bot->>Arbitrage: approve TokenA for spending
+    Note over Bot,Contract: Initial Setup
+    Bot->>TokenA: approve(Contract, amount)
+    Bot->>Contract: transferFrom(Bot, Contract, amount)
 
-    Arbitrage->>DEX1: approve TokenA
-    Arbitrage->>DEX1: swap TokenA → TokenB
-    DEX1-->>Arbitrage: send TokenB
+    Note over Contract,DEX2: First Swap (DEX1)
+    Contract->>TokenA: approve(DEX1, amount)
+    Contract->>DEX1: swapExactTokensForTokens(amount, 1, [TokenA, TokenB], Contract, deadline)
+    DEX1->>TokenA: transferFrom(Contract, DEX1, amount)
+    DEX1->>TokenB: transfer(Contract, amountOut)
+    DEX1-->>Contract: return amounts[]
 
-    Arbitrage->>DEX2: approve TokenB
-    Arbitrage->>DEX2: swap TokenB → TokenA
-    DEX2-->>Arbitrage: send TokenA (with profit)
+    Note over Contract,DEX2: Second Swap (DEX2)
+    Contract->>TokenB: approve(DEX2, token1Amount)
+    Contract->>DEX2: swapExactTokensForTokens(token1Amount, 1, [TokenB, TokenA], Bot, deadline)
+    DEX2->>TokenB: transferFrom(Contract, DEX2, token1Amount)
+    DEX2->>TokenA: transfer(Bot, finalAmount)
+    DEX2-->>Contract: return amounts[]
 
-    Arbitrage-->>Bot: transfer TokenA (result)
+    Note over Bot,Contract: Optional: Withdraw Remaining Tokens
+    Contract->>TokenB: approve(Contract, balance)
+    Contract->>TokenB: transferFrom(Contract, Bot, balance)
 
+    Note over Bot,Contract: Profit/Loss
+    Note right of Bot: Final Balance = Initial - amount + finalAmount
 ```
+
+## Features
+
+### Current
+- ✅ Direct token swaps between two DEXes
+- ✅ Support for Uniswap V2 and PancakeSwap V2
+- ✅ Owner-only access control
+- ✅ Token withdrawal functionality
+- ✅ Gas-efficient execution path
+
+### Planned (TODO)
+1. **Multi-DEX Support**
+   - [ ] Add support for more DEXes (SushiSwap, Curve, etc.)
+   - [ ] Implement DEX router factory for easy addition of new DEXes
+   - [ ] Add support for different DEX versions (V3, etc.)
+
+2. **Automated Arbitrage Detection**
+   - [ ] Implement off-chain price monitoring
+   - [ ] Add support for multi-hop arbitrage paths
+   - [ ] Create profit calculation module
+   - [ ] Add gas cost estimation
+
+3. **Gas Optimization**
+   - [ ] Implement batch processing for multiple opportunities
+   - [ ] Optimize token approvals
+   - [ ] Add gas price monitoring
+   - [ ] Implement gas-efficient token transfers
+
+4. **Advanced Slippage Protection**
+   - [ ] Add dynamic slippage calculation
+   - [ ] Implement price impact checks
+   - [ ] Add support for flash loan arbitrage
+   - [ ] Implement MEV protection
+
+## Technical Details
+
+### Contract Addresses
+- Uniswap V2 Router: `0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D`
+- PancakeSwap V2 Router: `0x10ED43C718714eb63d5aA57B78B54704E256024E` (BSC)
+- WETH: `0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2`
+- USDC: `0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48`
+
+### Key Functions
+
+#### `executeArbitrageTransaction`
+```solidity
+function executeArbitrageTransaction(
+    address token0,      // Starting token (e.g., WETH)
+    address token1,      // Intermediate token (e.g., DAI)
+    uint256 amountIn,    // Amount of token0 to use
+    bool directionDex1ToDex2  // true = DEX1->DEX2, false = DEX2->DEX1
+) external onlyOwner
+```
+
+#### `withdrawToken`
+```solidity
+function withdrawToken(address token) external onlyOwner
+```
+
+## Setup and Installation
+
+1. Clone the repository:
+```bash
+git clone https://github.com/yourusername/arbitrage-bot.git
+cd arbitrage-bot
+```
+
+2. Install dependencies:
+```bash
+npm install
+```
+
+3. Create a `.env` file:
+```env
+PRIVATE_KEY=your_private_key
+INFURA_URL=your_infura_url
+```
+
+4. Compile the contracts:
+```bash
+npx hardhat compile
+```
+
+5. Run tests:
+```bash
+npx hardhat test
+```
+
+## Security Considerations
+
+- The contract uses OpenZeppelin's audited IERC20 interface
+- All critical functions are restricted to the owner
+- Token approvals are managed carefully to prevent over-approval
+- Contract includes emergency withdrawal functionality
+
+## Contributing
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+## License
+
+This project is licensed under the GPL-3.0 License - see the [LICENSE](LICENSE) file for details.
+
+## Acknowledgments
+
+- [OpenZeppelin](https://openzeppelin.com/) for the ERC20 interface
+- [Uniswap](https://uniswap.org/) for the router interface
+- [PancakeSwap](https://pancakeswap.finance/) for the router interface
