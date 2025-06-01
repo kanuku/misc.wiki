@@ -1,40 +1,37 @@
 ```mermaid
 flowchart TD
-    subgraph EOA [Bot (Externally Owned Account)]
-        Bot
-    end
+    %% Main entities
+    Bot[Bot (EOA)]
+    Contract[Arbitrage Contract]
+    TokenA[Token A\n(e.g., WETH)]
+    TokenB[Token B\n(e.g., DAI)]
+    DEX1[Uniswap V2\nRouter]
+    DEX2[PancakeSwap V2\nRouter]
 
-    subgraph Contract [Arbitrage Smart Contract]
-        Arbitrage
-    end
+    %% Initial setup
+    Bot -->|1. Approve Token A| Contract
+    Bot -->|2. Transfer Token A| Contract
 
-    subgraph Tokens [Tokens]
-        TokenA[TokenA (e.g., WETH)]
-        TokenB[TokenB (e.g., DAI)]
-    end
+    %% First swap (DEX1)
+    Contract -->|3. Approve Token A| DEX1
+    Contract -->|4. Swap Token A → Token B| DEX1
+    DEX1 -->|5. Send Token B| Contract
 
-    subgraph DEX1 [Uniswap V2 Router]
-        DEX1Router
-    end
+    %% Second swap (DEX2)
+    Contract -->|6. Approve Token B| DEX2
+    Contract -->|7. Swap Token B → Token A| DEX2
+    DEX2 -->|8. Send Token A\n(with profit/loss)| Bot
 
-    subgraph DEX2 [PancakeSwap V2 Router]
-        DEX2Router
-    end
+    %% Styling
+    classDef default fill:#f9f9f9,stroke:#333,stroke-width:2px;
+    classDef contract fill:#e1f5fe,stroke:#0288d1,stroke-width:2px;
+    classDef token fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px;
+    classDef dex fill:#e8f5e9,stroke:#2e7d32,stroke-width:2px;
 
-    %% Token Approvals and Transfers
-    Bot -- approve TokenA --> Arbitrage
-    Bot -- transfer TokenA --> Arbitrage
+    class Contract contract;
+    class TokenA,TokenB token;
+    class DEX1,DEX2 dex;
 
-    %% Arbitrage flow direction: Dex1 to Dex2
-    Arbitrage -- approve TokenA --> DEX1Router
-    Arbitrage -- swap TokenA → TokenB --> DEX1Router
-    DEX1Router -- send TokenB --> Arbitrage
-
-    Arbitrage -- approve TokenB --> DEX2Router
-    Arbitrage -- swap TokenB → TokenA --> DEX2Router
-    DEX2Router -- send TokenA (with profit/loss) --> Bot
-
-    %% Optional: flow for reverse arbitrage
-    click Arbitrage href "https://etherscan.io/address/YOUR_CONTRACT_ADDRESS" _blank
-
+    %% Add clickable link to contract
+    click Contract "https://etherscan.io/address/YOUR_CONTRACT_ADDRESS" "View Contract on Etherscan"
 ```
